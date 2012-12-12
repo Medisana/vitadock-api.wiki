@@ -1,6 +1,6 @@
 As a third party developer you might be interested in the security measures to protect the data of the _VitaDock Online User_ and the data transfer between your application and the _VitaDock Online User_. For _VitaDock Online_ a public security risk assessment document (FMEA, _Failure Mode and Effects Analysis_) is available on request. It mainly discusses the state of the art “Open Authentication” protocol and its application for the _VitaDock Online_.
 
-Besides a general risk assessment the FMEA also provides a number of recommendations for security on the _Consumer_ side. When starting development of a _Consumer_, be advised to follow these guidelines. While we cannot check all client implementations we might revoke your application registration if there are serious failures providing the standards given in that section. We will provide you with an overview here shortly.
+Besides a general risk assessment the FMEA also provides a number of recommendations for security on the _Consumer_ side. When starting development of a _Consumer_, be advised to follow these guidelines. While we cannot check all client implementations we might revoke your application registration if there are serious failures providing the standards given in that section. _We will provide you with an overview of best practices here shortly._
 
 Further security measures are enacted on the side of _VitaDock Online_ (e.g. hashing of passwords), which are not publicly available. The measures satisfy standards given by large hosting companies like the German “Deutsche Telekom”.
 
@@ -19,5 +19,8 @@ The figures below show an overview of the security assessment of different parts
 
 > **Government**: Some attacks are only possible with significant resources and number of experts
 
-![Security threats client / server](/images/oauth/security_threats_clientserver.png)
+![Security threats client / server](images/oauth/security_threats_clientserver.png)
+![Security threats mobile](images/oauth/security_threats_mobile.png)
+![Security threats server](images/oauth/security_threats_serverside.png)
+![Security threats user interface](images/oauth/security_threats_userinterface.png)
 
