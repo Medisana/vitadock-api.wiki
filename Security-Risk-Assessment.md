@@ -4,7 +4,7 @@ Besides a general risk assessment the FMEA also provides a number of recommendat
 
 Further security measures are enacted on the side of _VitaDock Online_ (e.g. hashing of passwords), which are not publicly available. The measures satisfy standards given by large hosting companies like the German “Deutsche Telekom”.
 
-The figures below show an overview of the security assessment of different parts of _VitaDock Online_ and its connected components. [Figure 1](#Security threats client / server) examines the possible threats to the server/client communication. [Figure 2](#Security threats user interface) examines possible problems of the user interface where the login data is entered. [Figure 3](#Security threats mobile devices) examines security threats directed at the mobile phone (or the desktop application) itself. Finally, [Figure 4](#Security threats server side) examines threats to _VitaDock Online_ itself. 
+The figures below show an overview of the security assessment of different parts of _VitaDock Online_ and its connected components. [Figure 1](#Security threats client / server) examines the possible threats to the server/client communication. [Figure 2](#Security-threats-user-interface) examines possible problems of the user interface where the login data is entered. [Figure 3](#Security threats mobile devices) examines security threats directed at the mobile phone (or the desktop application) itself. Finally, [Figure 4](#Security threats server side) examines threats to _VitaDock Online_ itself. 
 
 * The round blue shape describe the type of attack
 * The red rectangles describe the possible consequences
