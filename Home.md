@@ -15,4 +15,4 @@ o	The _Consumer_ is a web service on a secured server and is accessed by the _Vi
 	No immediate login redirection is possible so the _VitaDock Online User _has to be informed by email about the redirection link including the _Unauthorized Access Token_. 
 -	If a _Consumer_ provides no callback URL (e.g. because of a lack of a web service or security restrictions) the (short) _Verifier Token _is displayed to the _VitaDock Online User_ in his browser and he has to communicate it to the _Consumer_ by other means (telephone, SMS, manual entry etc.)
 
-[[/api-images/oauth/Public_3rd_party_website_subscription_customer_to_3rd_party.png]]
+[[../api-images/oauth/Public_3rd_party_website_subscription_customer_to_3rd_party.png]]
