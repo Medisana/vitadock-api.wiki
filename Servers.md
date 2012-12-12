@@ -16,6 +16,8 @@ The test server is the most-up-to-date server with easy debugging capabilities o
 * **https://vitacloud.medisanaspace.com/auth**
 * **https://vitacloud.medisanaspace.com/data**
 
+**Please note that the data on these servers are potentially unsafe due to frequent untested updates. Do not store real data on the test servers.**
+
 ### Production server
 
 The production server is updated about twice each month and has advanced security measurements in place. Invalid accesses will quickly lead to a temporary ban of the IP address.
