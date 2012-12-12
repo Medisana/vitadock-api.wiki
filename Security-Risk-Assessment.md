@@ -20,6 +20,8 @@ The figures below show an overview of the security assessment of different parts
 > **Government**: Some attacks are only possible with significant resources and number of experts
 
 
+***
+
 
 ### Security threats client / server <a name='1'/>
 ![Security threats client / server](images/oauth/security_threats_clientserver.png)
