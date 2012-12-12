@@ -1,5 +1,6 @@
+
 * **[VitaDock](http://www.vitadock.com)<sup>®</sup>**: VitaDock<sup>®</sup> is Medisana's new product revolution and consists of a free application as well as the appropriate measuring modules for reading and managing your vital data together with your iPhone®, iPod touch®, or iPad®. For simplicity in this documentation it will simply be called "VitaDock".
-* **[Medisana AG](http://www.medisana.de)**: VitaDock<sup>®</sup> is produced and developed by Medisana AG, Jagenbergstraße 19, 41468 Neuss, Germany, www.medisana.de. For simplicity in this documentation it will simply be called "Medisana".
+* **[Medisana AG](http://www.medisana.de)**: VitaDock is produced and developed by Medisana AG, Jagenbergstraße 19, 41468 Neuss, Germany, www.medisana.de. For simplicity in this documentation it will simply be called "Medisana".
 * **[VitaDock Online](https://cloud.vitadock.com)**: The server system hosting data, keys and user credentials as well as the web application for signup and signin. Note that there is also a [Test environment server](https://vitacloud.medisanaspace.com) (see [Servers] for more information).
 * **[VitaDock (Application)](http://www.vitadock.com/vitadock-app/vitadock-app-benefits.html)**: The iPhone/Android application (by Medisana AG) that connects to a number of medical devices by Medisana AG and transmits/synchronizes the measurement data with _VitaDock Online_
 
