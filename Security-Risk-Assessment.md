@@ -19,18 +19,18 @@ The figures below show an overview of the security assessment of different parts
 
 > **Government**: Some attacks are only possible with significant resources and number of experts
 
-### Security threats client / server
+# Security threats client / server
 ![Security threats client / server](images/oauth/security_threats_clientserver.png)
 _Figure 1_
 
-### Security threats user interface
+# Security threats user interface
 ![Security threats user interface](images/oauth/security_threats_userinterface.png)
 _Figure 2_
 
-### Security threats mobile devices
+# Security threats mobile devices
 ![Security threats mobile](images/oauth/security_threats_mobile.png)
 _Figure 3_
 
-### Security threats server side
+# Security threats server side
 ![Security threats server](images/oauth/security_threats_serverside.png)
 _Figure 4_
