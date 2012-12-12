@@ -1,7 +1,7 @@
 # '''Purpose'''
 * This document is intended to reflect all publicly known web services fields that may or may not be accessible by a requesting instance (''Consumer''). In addition it describes the steps necessary to save or retrieve data from the ''VitaDock<sup>®</sup> Online Server Modules.''
 * This document also describes all publicly known fields that may or may not be accessible by a requesting instance. Based on these fields a protocol specification is to be created to describe an interface for a 3rd party to access data. 
-* The ''Consumer'' can connect to the ''VitaDock<sup>®</sup> Online Server'' via a HTTP REST interface and query for or save data related to the ''VitaDock<sup>®</sup> Online Server Modules''. 
+* The _Consumer_ can connect to the ''VitaDock<sup>®</sup> Online Server'' via a HTTP REST interface and query for or save data related to the ''VitaDock<sup>®</sup> Online Server Modules''. 
 * Any access to the ''VitaDock<sup>®</sup> Online Server Modules'' requires an explicit agreement by the corresponding ''VitaDock<sup>®</sup> Online User'', i.e. owner of the data.
 * Agreements by the ''VitaDock<sup>®</sup> Online User'' are handled by using ''Access Tokens'' whose ''Access Rights'' can be modified or completely revoked at any time by the ''VitaDock<sup>®</sup> Online User.''
 
