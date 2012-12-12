@@ -1,4 +1,3 @@
-
 * **[VitaDock](http://www.vitadock.com)<sup>®</sup>**: VitaDock<sup>®</sup> is Medisana's new product revolution and consists of a free application as well as the appropriate measuring modules for reading and managing your vital data together with your iPhone®, iPod touch®, or iPad®. For simplicity in this documentation it will simply be called "VitaDock".
 * **[Medisana AG](http://www.medisana.de)**: VitaDock is produced and developed by Medisana AG, Jagenbergstraße 19, 41468 Neuss, Germany, www.medisana.de. For simplicity in this documentation it will simply be called "Medisana".
 * **[VitaDock Online](https://cloud.vitadock.com)**: The server system hosting data, keys and user credentials as well as the web application for signup and signin. Note that there is also a [Test environment server](https://vitacloud.medisanaspace.com) (see [Servers] for more information).
@@ -39,5 +38,5 @@
 * **Unauthorized Access Token**: A value used by the _Consumer_ and _VitaDock Online_ to identify an initial request for an _Access Token_ throughout the authentication process
 * **Unauthorized Access Secret**: A value used by the _Consumer_ to proof ownership of the _Unauthorized Access Token_
 * **Verifier Token**: A value used by the _VitaDock Online_ to ensure that the _Consumer_ is who he claims to be
-* **Attacker**: A malicious third party trying to gain unauthorized access to data or user credentials of one, some or all _VitaDock Online Users, _not knowing secret or user credentials in the first place
-* **Man-in-the-Middle-Attack**: The action of a third party (through which the data between the _Consumer_ and _VitaDock Online_ is transferred ) of listening and possibly deciphering confidential data flows
+* **Attacker**: A malicious third party trying to gain unauthorized access to data or user credentials of one, some or all _VitaDock Online Users_, not knowing secret or user credentials in the first place
+* **Man-in-the-Middle-Attack**: The action of a third party (through which the data between the _Consumer_ and _VitaDock Online_ is transferred) of listening and possibly deciphering confidential data flows
