@@ -1,5 +1,4 @@
 
-
 * '''VitaDock Online Server''': The <nowiki>cloud.vitadock.com</nowiki> server 
 * '''VitaDock (Application)''': The iPhone/Android application (by Medisanaspace GmbH) that connects to a number of medical devices by Medisana and transmits/synchronizes the measurement data with the ''VitaDock Online Server''
 * '''VitaDock Online Server Module''': Refers to one of the following modules:
@@ -14,20 +13,20 @@
 
 * '''VitaDock Online Account''': An account on the ''VitaDock Online Server'' to store data of the ''VitaDock Online Server Modules''
 * '''VitaDock Online User''': An individual with a ''VitaDock Online Account'' on the ''VitaDock Online Server''
-* '''Web Interface:'' '''''The web site to register and change a ''VitaDock Online Account''.
+* '''Web Interface:''' The web site to register and change a ''VitaDock Online Account''.
 * '''OAuth''': The authentication protocol used for managing connections with the ''VitaDock Online Server''
-* '''Consumer: '''A 3rd party website or application that uses the ''OAuth'' protocol to access the ''VitaDock Online Server'' and the ''VitaDock Online Server Modules'' on behalf of the ''VitaDock Online User''
-* '''Application Token:''' A value used by a centralized ''Consumer'' (e.g. a web site) to identify itself to the ''VitaDock Online Server''
-* '''Application Secret: '''A value used by the centralized  ''Consumer'' to proof ownership of the ''Application Token'' to the ''VitaDock Online Server''
-* '''Device Token:''' A value used by a decentralized ''Consumer'' (e.g. an single instance of a mobile phone or desktop application) to identify itself to the ''VitaDock Online Server''
-* '''Device Secret:''' A value used by the decentralized ''Consumer'' to proof ownership of the ''Device Token'' to the ''VitaDock Online Server''
-* '''Access Token: '''A value used by the ''Consumer'' and ''VitaDock Online Server'' to allow and manage access rights to data of the modules
-* '''Access Rights:'' '''''Rules defined by the ''VitaDock Online User'' to restrict access of an ''Access Token'' to the ''VitaDock Online Server Modules''
-* '''''''''Access Secret: '''A value used by the ''Consumer'' to proof ownership of the ''Access Token'' to the ''VitaDock Online Server''
-* '''Unauthorized Access Token: '''A value used by the ''Consumer'' and ''VitaDock Online Server'' to identify an initial request for an ''Access Token'' throughout the authentication process
-* '''Unauthorized Access Secret: '''A value used by the ''Consumer'' to proof ownership of the ''Unauthorized Access Token''
-* '''Verifier Token: '''A value used by the ''VitaDock Online Server ''to ensure that the ''Consumer'' is who he claims to be
-* '''Attacker:''' A malicious third party trying to gain unauthorized access to data or user credentials of one, some or all ''VitaDock Online Users, ''not knowing secret or user credentials in the first place
-* '''Man-in-the-Middle-Attack:'' '''''The action of a third party (through which the data between the ''Consumer'' and ''VitaDock Online Server'' is transferred ) of listening and possibly deciphering confidential data flows
+* '''Consumer''': A 3rd party website or application that uses the ''OAuth'' protocol to access the ''VitaDock Online Server'' and the ''VitaDock Online Server Modules'' on behalf of the ''VitaDock Online User''
+* '''Application Token''': A value used by a centralized ''Consumer'' (e.g. a web site) to identify itself to the ''VitaDock Online Server''
+* '''Application Secret''': A value used by the centralized  ''Consumer'' to proof ownership of the ''Application Token'' to the ''VitaDock Online Server''
+* '''Device Token''': A value used by a decentralized ''Consumer'' (e.g. an single instance of a mobile phone or desktop application) to identify itself to the ''VitaDock Online Server''
+* '''Device Secret''': A value used by the decentralized ''Consumer'' to proof ownership of the ''Device Token'' to the ''VitaDock Online Server''
+* '''Access Token''': A value used by the ''Consumer'' and ''VitaDock Online Server'' to allow and manage access rights to data of the modules
+* '''Access Rights''': Rules defined by the ''VitaDock Online User'' to restrict access of an ''Access Token'' to the ''VitaDock Online Server Modules''
+* '''Access Secret''': A value used by the ''Consumer'' to proof ownership of the ''Access Token'' to the ''VitaDock Online Server''
+* '''Unauthorized Access Token''': A value used by the ''Consumer'' and ''VitaDock Online Server'' to identify an initial request for an ''Access Token'' throughout the authentication process
+* '''Unauthorized Access Secret''': A value used by the ''Consumer'' to proof ownership of the ''Unauthorized Access Token''
+* '''Verifier Token''': A value used by the ''VitaDock Online Server ''to ensure that the ''Consumer'' is who he claims to be
+* '''Attacker''': A malicious third party trying to gain unauthorized access to data or user credentials of one, some or all ''VitaDock Online Users, ''not knowing secret or user credentials in the first place
+* '''Man-in-the-Middle-Attack''': The action of a third party (through which the data between the ''Consumer'' and ''VitaDock Online Server'' is transferred ) of listening and possibly deciphering confidential data flows
 
 
