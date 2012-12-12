@@ -1,6 +1,6 @@
 # Server architecture
 
-* Test server
+* ## Test server
 ** Test
 
 * Connection to the server is made through three entry points:
