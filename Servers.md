@@ -1,6 +1,6 @@
 # Server architecture
 
-## General overview
+### General overview
 
 Connection to the server is made through three entry points:
 
@@ -8,7 +8,7 @@ Connection to the server is made through three entry points:
 * Authentication Service **/auth**
 * Data Service **/data**
 
-## Test server
+### Test server
 
 The test server is the most-up-to-date server with easy debugging capabilities on our sides and easy access for developers. Use this server first for initial testing and then move on to the production server. Please note that (due to regular updates) the server might go down sometimes.
 
@@ -16,7 +16,7 @@ The test server is the most-up-to-date server with easy debugging capabilities o
 * **https://vitacloud.medisanaspace.com/auth**
 * **https://vitacloud.medisanaspace.com/data**
 
-## Production server
+### Production server
 
 The production server is updated about twice each month and has advanced security measurements in place. Invalid accesses will quickly lead to a temporary ban of the IP address.
 
