@@ -25,16 +25,16 @@ The figures below show an overview of the security assessment of different parts
 
 ### Security threats client / server <a name='1'/>
 ![Security threats client / server](images/oauth/security_threats_clientserver.png)
-_Figure 1_
+_Figure 1_ - Security assessment (communication)
 
 ### Security threats user interface <a name='2'/>
 ![Security threats user interface](images/oauth/security_threats_userinterface.png)
-_Figure 2_
+_Figure 2_ - Security assessment (web interface)
 
 ### Security threats mobile devices <a name='3'/>
 ![Security threats mobile](images/oauth/security_threats_mobile.png)
-_Figure 3_
+_Figure 3_ - Security assessment (distributed applications)
 
 ### Security threats server side <a name='4'/>
 ![Security threats server](images/oauth/security_threats_serverside.png)
-_Figure 4_
+_Figure 4_ - Security assessment (_VitaDock Online_)
