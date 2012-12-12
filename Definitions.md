@@ -1,4 +1,4 @@
-* '''**VitaDock Online Server**''': The <nowiki>cloud.vitadock.com</nowiki> server 
+* **VitaDock Online Server**: The <nowiki>cloud.vitadock.com</nowiki> server 
 * '''VitaDock (Application)''': The iPhone/Android application (by Medisanaspace GmbH) that connects to a number of medical devices by Medisana and transmits/synchronizes the measurement data with the ''VitaDock Online Server''
 * '''VitaDock Online Server Module''': Refers to one of the following modules:
 
