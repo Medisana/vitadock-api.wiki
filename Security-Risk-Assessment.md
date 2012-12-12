@@ -37,4 +37,4 @@ _Figure 3_ - Security assessment (distributed applications)
 
 ### Security threats server side <a name='4'/>
 ![Security threats server](images/oauth/security_threats_serverside.png)
-_Figure 4_ - Security assessment (_VitaDock Online_)
+_Figure 4_ - Security assessment _VitaDock Online_
