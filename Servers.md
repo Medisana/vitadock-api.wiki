@@ -1,11 +1,21 @@
 # Server architecture
 
-* ## Test server
-** Test
+## General overview
 
-* Connection to the server is made through three entry points:
--	Connection to the server is made through three entry points:
-o	Web Interface (https://cloud.vitadock.com)
-o	Authentication Service (https://cloud.vitadock.com/auth)
-o	Data Service (https://cloud.vitadock.com/data)
--	Some transactions require HTTPS. This will be documented and implemented at a later date. 
+Connection to the server is made through three entry points:
+
+* Web Interface **/**
+* Authentication Service **/auth**
+* Data Service **/data**
+
+## Test server
+
+The test server is the most-up-to-date server with easy debugging capabilities on our sides and easy access for developers. Use this server first for initial testing and then move on to the production server. Please note that (due to regular updates) the server might go down sometimes.
+
+* **https://vitacloud.medisanaspace.com**
+
+## Production server
+
+The production server is updated about twice each month and has advanced security measurements in place. Invalid accesses will quickly lead to a temporary ban of the IP address.
+
+* **https://cloud.vitadock.com**
