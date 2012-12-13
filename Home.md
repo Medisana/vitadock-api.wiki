@@ -1,1 +1,1 @@
-See [pages](pages)
+See [pages](_pages)
