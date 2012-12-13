@@ -1,1 +1,1 @@
-See [pages](_pages)
+See [pages](wiki/_pages)
