@@ -19,6 +19,7 @@ _Be advised that the push/subscription functionality currently only works in con
 
 Invalidating an _Access Token_ can be done from two sides. You can invalidate (delete) the _Access Token_ in your database and stop synchronizing with _VitaDock Online_ or the user (or _VitaDock Online_) can invalidate the _Access Token_ on the server side. For the former case you are advised to call _VitaDock Online_ yourself to invalidate the _Access Token_, for the latter case, instead of waiting for a 401 error to occur, you can add a service to your _Monitoring URL_. This service is called whenever the _Access Token_ becomes invalid on the _VitaDock Online_ side.
 
+TODO under construction
 See [Figure 2](#2) for a diagram of the process.
 
 
