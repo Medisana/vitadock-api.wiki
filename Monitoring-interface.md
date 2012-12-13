@@ -10,12 +10,16 @@ If multiple valid and suitable _Access Tokens_ were found for an _Application_ t
 
 After that, all the _Monitoring URLs_ of the corresponding _Applications_ of the selected _Access Tokens_ are called with a signed GET request (i.e. _VitaDock Online_ attaches a signed _Authorization Header_ just as the _Consumer_ usually does with requests to _VitaDock Online_). This way the _Consumer_ can check the validity of the request and determine which user account on his side needs to be synchronized with _VitaDock Online_. This can be done by the _Consumer_ by searching through his user database for the connected _Access Token_. See [Figure 1](#1) for a diagram of the process.
 
-> Please note that _Access Tokens_ are only for identifying the user on the part of the _Consumer_ and might already be invalid (e.g. it reached its maximum number of read accesses, the user has changed his password or the user has revoked the access rights from your application in the meantime). It is up to your application to check if there is an 401 Not Authorized error when accessing _VitaDock Online_ and redirect the user to the login/permission request page.
+> Please note that _Access Tokens_ are only for identifying the user on the part of the _Consumer_ and might already be invalid (e.g. it reached its maximum number of read accesses, the user has changed his password or the user has revoked the access rights from your application in the meantime). It is up to your application to check if there is an _401 Not Authorized_ error when accessing _VitaDock Online_ and redirect the user to the login/permission request page.
 
 _Be advised that the push/subscription functionality currently only works in connection with a Consumer providing a web service (i.e. a running server with a real URL). Later versions will support the Apple Push Notification service, email notification and SMS notification._
 
 
-# Unsubscription
+# Unsubscription (partly under construction, March 2013)
+
+Invalidating an _Access Token_ can be done from two sides. You can invalidate (delete) the _Access Token_ in your database and stop synchronizing with _VitaDock Online_.
+Instead of waiting for a 401 error to happen you can also 
+
 
 See [Figure 2](#2) for a diagram of the process.
 
