@@ -12,12 +12,24 @@ After that, all the _Monitoring URLs_ of the corresponding _Applications_ of the
 
 > Please note that _Access Tokens_ are only for identifying the user on the part of the _Consumer_ and might already be invalid (e.g. it reached its maximum number of read accesses, the user has changed his password or the user has revoked the access rights from your application in the meantime). It is up to your application to check if there is an 401 Not Authorized error when accessing _VitaDock Online_ and redirect the user to the login/permission request page.
 
-_Be advised that the push/subscription functionality currently only works in connection with a _Consumer_ providing a web service (i.e. a running server with a real URL). Later versions will support the Apple Push Notification service, email notification and SMS notification._
+_Be advised that the push/subscription functionality currently only works in connection with a Consumer providing a web service (i.e. a running server with a real URL). Later versions will support the Apple Push Notification service, email notification and SMS notification._
 
-![Subscription business process](images/architecture/subscription.png) <a name="1" />
+
+# Unsubscription
+
+See [Figure 2](#2) for a diagram of the process.
+
+
+***
+
+# Subscription process <a name="1" />
+
+![Subscription business process](images/architecture/subscription.png) 
 _Figure 1_ - Subscription process
 
+***
 
+# Subscription process <a name="2" />
 
-![Unsubscription business process](images/architecture/unsubscription.png) <a name="2" />
+![Unsubscription business process](images/architecture/unsubscription.png)
 _Figure 2_ - Unsubscription process
