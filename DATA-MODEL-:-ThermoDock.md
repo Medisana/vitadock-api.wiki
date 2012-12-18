@@ -1,25 +1,121 @@
+## Main Values
 
-1.1	**ThermoDock**
-**Main Value/s
-****
-****Friendly Name-Parameter name-Description-Type-Comment
-**
-Body temperature-body_temperature-Body temperature in degrees celsius-Float-Range: 34.0°C – 42.2°C
+<table>
+ <tr>
+  <td>
+  <b>
+Friendly Name</b>
+  </td>
+  <td>
+  <b>
+Parameter name</b>
+  </td>
+  <td>
+  <b>
+Description</b>
+  </td>
+  <td>
+ <b>
+Type</b>
+  </td>
+  <td>
+  <b>
+Comment</b>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <u>
+Body temperature</u>
+  </td>
+  <td>
+  <u>
+body_temperature</u>
+  </td>
+  <td>
+  Body temperature in degrees celsius
+  </td>
+  <td>
+ 
+Float
+  </td>
+  <td>
+  Range: 34.0°C - 42.2°C
+  </td>
+ </tr>
+</table>
 
 
 
+## Additional Values
 
-
-
-**Additional Values
-****
-****Friendly Name-Parameter name-Description-Type-Comment
-**
-Body temperature target min-body_temperature_target_min-Minimum value for optimal body temperature range-Float-User setting
-
-Range: 34.0°C – 42.2°C
-
-Body temperature target max-body_temperature_target_max-Maximum value for optimal body temperature range-Float-User setting
-
-Range: 34.0°C – 42.2°C
-
+<table>
+ <tr>
+  <td>
+  <b>
+Friendly Name</b>
+  </td>
+  <td>
+  <b>
+Parameter name</b>
+  </td>
+  <td>
+  <b>
+Description</b>
+  </td>
+  <td>
+ <b>
+Type</b>
+  </td>
+  <td>
+  <b>
+Comment</b>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <u>
+Body temperature
+  target min</u>
+  </td>
+  <td>
+  <u>
+body_temperature_target_min</u>
+  </td>
+  <td>
+  Minimum value for optimal body
+  temperature range
+  </td>
+  <td>
+  
+Float
+  </td>
+  <td>
+  User setting
+  Range: 34.0°C - 42.2°C
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <u>
+Body temperature
+  target max</u>
+  </td>
+  <td>
+  <u>
+body_temperature_target_max</u>
+  </td>
+  <td>
+  Maximum value for optimal body
+  temperature range
+  </td>
+  <td>
+  
+Float
+  </td>
+  <td>
+  User setting
+  Range: 34.0°C - 42.2°C
+  </td>
+ </tr>
+</table>
