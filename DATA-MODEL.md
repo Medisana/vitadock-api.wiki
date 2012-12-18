@@ -1,40 +1,28 @@
-1	Data Model**
+# Data types
 
-| Type      | Description                        | Format | Example |
-| --------- | ---------------------------------- | ---------------------------- | --------------------------------------------------: |
-|  GUID     |  36 characters                     |   Standard GUID/UUID format  |  936DA01F-9ABD-4D9D-80C7-02AF85C822A8               |
-|  Datetime |  ms since 00:00:00 UTC, 1 Jan 1970 |   Long                       |  1341419290000 (for Wed, 04 Jul 2012 16:28:10 GMT) |
-|  String   |                                    |                              |  This is a string.                                 |
-|  Float    |                                    |                              |  36.8                                              |
-|  Integer  |   non-negative number              |                              |  123                                               |
+<table>
+<tr><th>Type</th><th>Description</th><th>Format</th><th>Example</th></tr>
+<tr><td>GUID</td><td>36 characters</td><td>Standard GUID/UUID format</td><td>936DA01F-9ABD-4D9D-80C7-02AF85C822A8</td></tr>
+<tr><td>Datetime</td><td>ms since 00:00:00 UTC, 1 Jan 1970</td><td>Long                       </td><td>1341419290000 (for Wed, 04 Jul 2012 16:28:10GMT*)</td></tr>
+<tr><td>String</td><td> </td><td> </td><td>This is a string.</td></tr>
+<tr><td>Float</td><td> </td><td> </td><td>36.8</td></tr>
+<tr><td>Integer</td><td>non-negative number</td><td> </td><td>123</td></tr>
+</table>
 
-
-http://www.epochconverter.com/
-
-**Data types
-****
-****Type-Description-Format-Example
-**
-GUID-36 characters-Standard GUID/UUID format-936DA01F-9ABD-4D9D-80C7-02AF85C822A8
-
-Datetime-Timestamp (UTC)-Long (ms since Thu Jan 01 1970 01:00:00 GMT+0100)
-
--1328194539468
+*http://www.epochconverter.com/
 
 
+# Required Values for requests
 
-String-Variable length--This is a string.
-
-Float-No --36.8
-
->
-
->
-1.1	**Required Values**
 -	All underlined values have to be provided with each POST
 -	All other values are optional, if they have no value (e.g. measurement not taken, user skipped manual entry etc.) they should not be set to some default value but instead be skipped when posting the JSON object
--	“Main values” describe values that can be created 
+-	"Main values" describe values that can be created 
 -	Additional values are optional values that can be entered by the user, calculated out of the measurements or retrieved from the user settings 
+
+<table>
+<tr><td>hi</td><td>2</td></tr>
+</table>
+
 2	**General**
 
 Data present in each type of measurement across all modules cases. See exceptions!
