@@ -19,54 +19,254 @@
 -	"Main values" describe values that can be created 
 -	Additional values are optional values that can be entered by the user, calculated out of the measurements or retrieved from the user settings 
 
+### General values
+
+_Data present in each type of measurement across all modules cases. See exceptions!_
+
 <table>
-<tr><td>hi</td><td>2</td></tr>
+ <tr>
+  <td>
+  <b>
+Friendly Name</b>
+  </td>
+  <td>
+  <b>
+Parameter name</b>
+  </td>
+  <td>
+  <b>
+Description</b>
+  </td>
+  <td>
+ <b>
+Type</b>
+  </td>
+  <td>
+  <b>
+Comment</b>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  Uuid
+  </td>
+  <td>
+  id
+  </td>
+  <td>
+  Unique identifier of an entry
+  </td>
+  <td>
+ 
+GUID
+  </td>
+  <td>
+  ID is created by the server when
+  receiving the entry.
+  </td>
+ </tr>
+ <tr>
+  <td><u>
+Timestamp of
+  measurement</u>
+  </td>
+  <td>
+measurement_date
+  </td>
+  <td>
+  Timestamp (UTC) at which measurement
+  was performed. Set by iOS device
+  </td>
+  <td>
+ 
+DateTime
+  </td>
+  <td>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  Timestamp of last update
+  </td>
+  <td>
+  updated_date
+  </td>
+  <td>
+  Timestamp (UTC) at which result was
+  transmitted to the server.
+  </td>
+  <td>
+ 
+DateTime
+  </td>
+  <td>
+  This timestamp will be used to sync
+  latest measurements and is set by the server.
+  </td>
+ </tr>
+ <tr>
+  <td>
+ 
+Active flag
+  </td>
+  <td>
+  active
+  </td>
+  <td>
+  Flag to specify if the specific item is
+  active or if it was marked for removal on the server
+  </td>
+  <td>
+ 
+Boolean
+  </td>
+  <td>
+  true: normal entry
+  false: this entry was deleted
+  </td>
+ </tr>
 </table>
 
-2	**General**
+### Additional values
 
-Data present in each type of measurement across all modules cases. See exceptions!
-**General Value/s
-****
-****Friendly Name-Parameter name-Description-Type-Comment
-**
-Uuid-id-Unique identifier of an entry-GUID-ID is created by the server when receiving the entry.
+<table>
+ <tr>
+  <td>
+  <b>
+Friendly Name</b>
+  </td>
+  <td>
+  <b>
+Parameter name</b>
+  </td>
+  <td>
+  <b>
+Description</b>
+  </td>
+  <td>
+ <b>
+Type</b>
+  </td>
+  <td>
+  <b>
+Comment</b>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  Activity status <sup>1.)</sup>
+  </td>
+  <td>
+  activity_status
+  </td>
+  <td>
+  Activity status. Part of a user's
+  comments for the current measurement
+  </td>
+  <td>
+ 
+Integer
+  </td>
+  <td>
+  0: sick
+  1: resting
+  2: normal
+  3: active/sports
+  </td>
+ </tr>
+ <tr>
+  <td>
+  Mood <sup>1.)</sup>
+  </td>
+  <td>
+  mood
+  </td>
+  <td>
+  Mood. Part of a user's comment for
+  the current measurement
+  </td>
+  <td>
+ 
+Integer
+  </td>
+  <td>
+  0: happy
+  1: neutral
+  2: sad
+  </td>
+ </tr>
+ <tr>
+  <td>
+  Meal status <sup>1.) 2.)</sup>
+  </td>
+  <td>
+  meal_status
+  </td>
+  <td>
+  Meal status. Part of a user's
+  comments for the current measurement
+  </td>
+  <td>
+ 
+Integer
+  </td>
+  <td>
+  0: before meal
+  1: after meal
+  </td>
+ </tr>
+ <tr>
+  <td>
+  Note <sup>1.)</sup>
+  </td>
+  <td>
+  note
+  </td>
+  <td>
+  Textual comment. Part of a user's
+  comments for the current measurement
+  </td>
+  <td>
+ 
+String
+  </td>
+  <td>
+  Maximum length of string is 512
+  characters
+  </td>
+ </tr>
+ <tr>
+  <td>
+  Module serial ID
+  </td>
+  <td>
+  module_serial_id
+  </td>
+  <td>
+  Serial number of the corresponding
+  hardware module that measured the value (optional)
+  </td>
+  <td>
+ 
+String
+  </td>
+  <td>
+  Maximum length of string is 32
+  characters
+  </td>
+ </tr>
+</table>
 
-Timestamp of measurement-measurement_date-Timestamp (UTC) at which measurement was performed. Set by iOS device-DateTime-
 
-Timestamp of last update-updated_date-Timestamp (UTC) at which result was transmitted to the server.-DateTime-This timestamp will be used to sync latest measurements and is set by the server.
+<sup>
+1.) 
+</sup>Does not apply for
+GlucoDockInsulin and GlucoDockMeal
 
-Active flag-active-Flag to specify if the specific item is active or if it was marked for removal on the server-Boolean-true: normal entry
+<sup>
+2.) 
+</sup>Does not apply for
+ThermoDock, CardioDock
 
-false: this entry was deleted
-**Additional Values
-****
-****Friendly Name-Parameter name-Description-Type-Comment
-**
-Activity status 1.)-activity_status-Activity status. Part of a user’s comments for the current measurement-Integer-0: sick
-
-1: resting
-
-2: normal
-
-3: active/sports
-
-Mood 1.)-mood-Mood. Part of a user’s comment for the current measurement-Integer-0: happy
-
-1: neutral
-
-2: sad
-
-Meal status 1.) 2.)-meal_status-Meal status. Part of a user’s comments for the current measurement-Integer-0: before meal
-
-1: after meal
-
-Note 1.)-note-Textual comment. Part of a user’s comments for the current measurement-String-Maximum length of string is 512 characters
-
-Module serial ID-module_serial_id-Serial number of the corresponding hardware module that measured the value (optional)-String-Maximum length of string is 32 characters
-
-
-1.)	Does not apply for GlucoDockInsulin and GlucoDockMeal
-2.)	Does not apply for ThermoDock, CardioDock
 
 
