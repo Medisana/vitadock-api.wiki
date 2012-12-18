@@ -29,8 +29,7 @@ Comment</b>
 Body temperature</u>
   </td>
   <td>
-  <u>
-body_temperature</u>
+body_temperature
   </td>
   <td>
   Body temperature in degrees celsius
@@ -79,8 +78,7 @@ Body temperature
   target min</u>
   </td>
   <td>
-  <u>
-body_temperature_target_min</u>
+body_temperature_target_min
   </td>
   <td>
   Minimum value for optimal body
@@ -102,8 +100,7 @@ Body temperature
   target max</u>
   </td>
   <td>
-  <u>
-body_temperature_target_max</u>
+body_temperature_target_max
   </td>
   <td>
   Maximum value for optimal body
