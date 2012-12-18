@@ -1,5 +1,15 @@
 1	Data Model**
 
+| Type      | Description                        | Format | Example |
+| --------- | ---------------------------------- | ---------------------------- | --------------------------------------------------: |
+|  GUID     |  36 characters                     |   Standard GUID/UUID format  |  936DA01F-9ABD-4D9D-80C7-02AF85C822A8               |
+|  Datetime |  ms since 00:00:00 UTC, 1 Jan 1970 |   Long                       |  1341419290000 (for Wed, 04 Jul 2012 16:28:10 GMT) |
+|  String   |                                    |                              |  This is a string.                                 |
+|  Float    |                                    |                              |  36.8                                              |
+|  Integer  |   non-negative number              |                              |  123                                               |
+
+
+http://www.epochconverter.com/
 
 **Data types
 ****
