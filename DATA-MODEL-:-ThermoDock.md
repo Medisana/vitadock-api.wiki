@@ -1,4 +1,4 @@
-## Main Values
+### Main Values
 
 <table>
  <tr>
@@ -47,7 +47,7 @@ Float
 
 
 
-## Additional Values
+### Additional Values
 
 <table>
  <tr>
