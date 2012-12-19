@@ -2,7 +2,7 @@
 
 ### General overview
 
-Connection to the server is made through three entry points:
+Connection to VitaDock Online is made through three entry points:
 
 * Web Interface **/**
 * Authentication Service **/auth**
