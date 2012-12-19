@@ -1,6 +1,6 @@
 ## Getting Authorization for a Consumer
 
--	To access the data on the _VitaDock Online Server_ the _Consumer_ has to acquire a so-called _Access Token_ and an _Access Secret_. This is accomplished by requesting an _Unauthorized Access_, redirecting the user to the _VitaDock Online Server _login page (within a safe browser environment) and waiting for a callback (identified by the _Unauthorized Access Token_) by the _VitaDock Online Server _when the _VitaDock Online User_ was authenticated.
+-	To access the data on _VitaDock Online_ the _Consumer_ has to acquire a so-called _Access Token/Secret_ pair. This is accomplished by requesting an _Unauthorized Access_, redirecting the user to the _VitaDock Online_ login page (within a safe browser environment) and waiting for a callback (identified by the _Unauthorized Access Token_) by _VitaDock Online_ when the _VitaDock Online User_ was authenticated.
 
 ### Overview
 
@@ -10,22 +10,24 @@
 
 
 ![Steps to acquire an access token / secret pair](images/oauth/Public_3rd_party_website_subscription_customer_to_3rd_party.png) <a name="1" />
+
 _Figure 1_ - Steps to acquire an _Access Token/Secret_ pair
 
 
 ### Mobile/Desktop applications
 
--	_Consumers_ running on Smart Phones or as Desktop applications are potentially insecure as their _Application Token_ and _Application Secret_ can be retrieved by an _Attacker_ by disassembling the application.
+-	_Consumers_ running on Smart Phones or as Desktop applications are potentially insecure as their _Application Token/Secret_ pair can be retrieved by an _Attacker_ by disassembling the application.
 -	In addition, the _VitaDock Online User_ might want to give individual _Access Rights_ for different instances of the application (e.g. allowing reading and writing with the _VitaDock_ _Application_ on his iPhone while restricting a certain _Consumer_ on his iPad to read only the last 30 entries).
--	To accomplish this, the _Consumer_ has to exchange its _Application Token_ and _Application Secret _for an individual _Device Token_ and _Device Secret_ which will then be used instead (see [Figure 2](#2)).
-o	An _Attacker_ that has obtained the _Application Secret_ can still generate an own _Device Token_ and _Device Secret _and pose as the _Consumer_ but it will have to be separately authenticated by the _VitaDock Online User _(i.e. the _VitaDock Online User_ can only authenticate individual instances but never the corresponding application in general) and it will have no access to existing _Access Tokens._ 
-o	The _Attacker _is also unable to decipher encrypted data flows or launch successful man-in-the-middle attacks somewhere along the flow.
+-	To accomplish this, the _Consumer_ has to exchange its _Application Token/Secret_ pair for an individual _Device Token/Secret_ pair which will then be used instead (see [Figure 2](#2)).
+o	An _Attacker_ that has obtained the _Application Secret_ can still generate an own _Device Token/Secret_ pair and pose as the _Consumer_ but it will have to be separately authenticated by the _VitaDock Online User_ (i.e. the _VitaDock Online User_ can only authenticate individual instances but never the corresponding application in general) and it will have no access to existing _Access Tokens._ 
+o	The _Attacker_ is also unable to decipher encrypted data flows or launch successful man-in-the-middle attacks somewhere along the flow.
 
 
 
 
 
 ![Registration of a new device](images/oauth/Public_3rd_party_register_device.png) <a name="2" />
+
 _Figure 2_ - Registration of a new device
 
 
@@ -38,6 +40,7 @@ _Figure 2_ - Registration of a new device
 
 
 ![Request of an _Unauthorized Access Token/Secret_ pair](images/oauth/Public_3rd_party_request_unauthorized_access.png) <a name="3" />
+
 _Figure 3_ - Request of an _Unauthorized Access Token/Secret_ pair
 
 
@@ -50,6 +53,7 @@ _Figure 3_ - Request of an _Unauthorized Access Token/Secret_ pair
 
  
 ![Login screen](images/screenshots/login.png) <a name="4" />
+
 _Figure 4_ - Login screen
 
 
@@ -61,14 +65,15 @@ When logging in using a mobile device or desktop application the first time the 
 ### Access Rights
 
 -	After the _VitaDock Online User_ has logged in successfully, he is transferred to an access mask. In this access mask the _VitaDock Online User_ all access information about the application demanding permission to access the user’s data will be shown.
--	The _VitaDock Online User _will have the possibility to adapt the access limits/rights of the request or deny the access to the data (see [Figure 5](#5)), currently it is only possible to either allow or deny the access.
--	After the access is granted a _Verifier Token_ (together with the _Unauthorized Access Token_)_ _will be sent to the _Consumer’s _callback URL (this will be done via a redirect from the browser back to the _Application_ or the web site of the _Consumer _
-o	If no callback URL was set up for the application then the _Verifier Token_ is displayed to the _VitaDock Online User_ on the screen.
--	If the _VitaDock Online User_ denied the request for permission the string “denied=true” (together with the _Unauthorized Access Token_) will be sent to the _Consumer’s _callback URL (this will be done via a redirect from the browser back to the _Application_ or the web site of the _Consumer_
-o	If no callback URL was set up for the application then a message is displayed to the _VitaDock Online User._
+-	The _VitaDock Online User_ will have the possibility to adapt the access limits/rights of the request or deny the access to the data (see [Figure 5](#5)), currently it is only possible to either allow or deny the access.
+-	After the access is granted a _Verifier Token_ (together with the _Unauthorized Access Token_)  will be sent to the _Consumer’s_ _callback URL_ (this will be done via a redirect from the browser back to the _Application_ or the web site of the _Consumer_.
+  -	If no _callback URL_ was set up for the application then the _Verifier Token_ is displayed to the _VitaDock Online User_ on the screen.
+-	If the _VitaDock Online User_ denied the request for permission the string “denied=true” (together with the _Unauthorized Access Token_) will be sent to the _Consumer’s_ _callback URL_ (this will be done via a redirect from the browser back to the _Application_ or the web site of the _Consumer_
+o	If no callback URL was set up for the application then a message is displayed to the _VitaDock Online User_.
 
 
 ![Permission Request screen after user authentication](images/screenshots/Permission_en.jpg) <a name="5" />
+
 _Figure 5_ - Permission Request screen after user authentication
 
 
@@ -82,4 +87,5 @@ _Figure 5_ - Permission Request screen after user authentication
 
 
 ![Request of an _Authorized Access Token/Secret_ pair](images/oauth/Public_3rd_party_request_authorized_access.png) <a name="6" />
+
 _Figure 6_ - Request of an _Authorized Access Token/Secret_ pair
