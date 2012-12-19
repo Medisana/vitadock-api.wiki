@@ -1,4 +1,3 @@
-
 ### Main values
 
 <table>
