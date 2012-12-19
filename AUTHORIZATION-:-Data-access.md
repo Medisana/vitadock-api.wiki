@@ -9,7 +9,7 @@ With the _Access Token/Secret_ pair the _Consumer_ can access the data connected
 
 Please 
 
-![Data access by a Consumer](images/oauth/public_3rd_party_data_retrieval.png) <a name="1"/>
+![Data access by a Consumer](images/oauth/Public_3rd_party_data_retrieval.png) <a name="1"/>
 _Figure 1_ - Data access by a _Consumer_
 
 ![Subscription business process](images/architecture/subscription.png)
