@@ -1,98 +1,109 @@
 ## Introduction
 
-Many requests demand an authorization header consisting of several parameters. The following sections describe how to build and sign the header with a secret.
+Many requests demand the existence of an _Authorization Header_ in the HTTP Header of a request. The following sections describe how to build and sign the header with a secret. The most important steps are:
 
--	All HTTP requests with an Authorization Header need to be
-o	single-part
-o	Content-Type: application/x-www-form-urlencoded
-o	Content-Type: application/json;charset=utf-8 (for JSON array calls)
--	The Authorization header has to start with “OAuth”
+- Gather request method (GET, POST)
+- Compile the JSON string with the data if needed (e.g. for POST requests)
+- Gather POST data (e.g. the JSON string with the data if needed)
+- Gather OAuth parameters (secrets, tokens, timestamp, nonce etc.)
+- Gather GET parameters (max, start, date_since etc.)
+- Sort parameters alphabetically and URLencode them
+- URLencode POST data (if needed)
+- Compile Request URL and URLencode it
+- Concatenate all elements
+- Calculate signature (HMAC-SHA256, Base64)
+- Construct _Authorization Header_ out of OAuth parameters and signature
+- Construct HTTP Request out of _Authorization header_ (and POST data if needed)
 
-## Parameter encoding
+### HTTP Request
 
--	Parameter names and values are **case sensitive**
--	Parameters **must not appear more than once** per request
--       All parameters are required unless otherwise noted
--	Hexadecimal characters in encodings must be upper case 
--	Text names and values must be encoded as UTF-8 octets before percent-encoding them per RFC3629 
--	All characters except ([A-Z,a-z,0-9,’-‘,’.’,’_’,’~’]) must be encoded
--	There are libraries that implement parameter encoding (e.g. URLEncode)
-o	**Please note** that existing implementations/libraries might differ, for example some libraries do not encode apostrophe (‘) into %27. E.g. “I’m sick” needs to be encoded into “I%27m+sick”.
+- All HTTP requests with an _Authorization Header_ need to be
+    - single-part
+    - Content-Type: application/x-www-form-urlencoded
+    - Content-Type: application/json;charset=utf-8 (for JSON array calls)
+- Parameter names and values are **case sensitive**
+- Parameters **must not appear more than once** per request
+- All parameters are required unless otherwise noted
 
-## Signing
-
--	Most of the requests have to be signed with a signature. 
--	The signature becomes part of the OAuth Authorization header.
--	The signature is constructed from a number of parameters of the HTTP Request (the _Signature Base String_) and encrypted using strings only known to the _Consumer_ and _VitaDock Online_. 
-o	The parameters include a timestamp (`oauth_timestamp`) and a random string (`oauth_nonce`) to ensure the uniqueness of the call. This way _VitaDock Online_ can establish that the request comes from a trusted source by preventing a _Man-in-the-Middle Attack_ where the _Attacker_ simply repeats the call he has intercepted.
 
 ## Nonce and Timestamp
--	The nonce in combination with the timestamp allows _VitaDock Online_ to verify that a request has never been made before and helps prevent replay attacks. 
--	The timestamp is expressed in the number of milliseconds since January 1, 1970 00:00:00 UTC. 
--	The timestamp value MUST be a positive integer and MUST be equal or greater than the timestamp used in previous requests.
--	For each request the _Consumer_ must generate a nonce value that is unique in combination with that timestamp.
--	A nonce is a random string (36 characters, e.g. a UUID), uniquely generated for each request. 
--	A timestamp in the request reduces the possibility that old requests are reused and repeated. This way an _Attacker_ has only little time to act.
 
-## Construct Request URL
--	The _Signature Base String_ includes the request absolute URL, tying the signature to a specific endpoint. The URL used in the Signature Base String MUST include the scheme, authority, and path, and MUST exclude the query and fragment as defined by [RFC3986] section 3. 
--	The URL scheme and authority MUST be lowercase and include the port number; http default port 80 and https default port 443 MUST be excluded. 
--	Finally the string is encoded according to section 5.2
--	**Example:** 
-o	The  request 
-	HTTP://Example.com:80/resource?id=123
-o	Is included in the Signature Base String as: 
-	http%3A%2F%2Fexample.com%2Fresource
-1.3.3	**Base Parameter String**
--	The parameters are normalized into a single string as follows: 
-o	HTTP parameters are sorted by name, using lexicographical byte value ordering. If two or more parameters share the same name, they are sorted by their value. For example: a=1, c=hi%20there, f=25, f=50, f=a, z=p, z=t
-o	All parameters are concatenated in their sorted order into a single string. For each parameter, the name is separated from the corresponding value by an ‘=’ character (ASCII code 61), even if the value is empty. Each name-value pair is separated by an ‘&’ character (ASCII code 38).
-o	The following parameters are used (**ordered alphabetically!**):
-	date_since
-•	(optional for loading/syncing entries)
-	id
-•	(for deleting entries)
-	max
-•	(optional for loading/syncing entries)
-	oauth_consumer_key
-•	_Application Token_ or
-•	_Device Token_ respectively
-	oauth_nonce
-	oauth_signature_method
-	oauth_timestamp
-	oauth_token
-•	_Unauthorized Access Token_ – for Request Access POSTs
-•	_Access Token – for _Request Data GETs/POSTs
-	oauth_verifier
-•	_Verifier Token _– for Request Access POSTs
-	oauth_version
-•	optional, can be omitted for current version (1.0a)
-	start
-•	(optional for loading/syncing entries)
-	Additional parameters in the HTTP POST request body (i.e. parameters from the URL)
-o	JSON encoded POST data is put at the very end 
--	**Finally the string is encoded according to section 5.2**
-1.3.4	**Base Signature String**
--	The following items MUST be concatenated **in order **into a single string. Each item is separated by an ‘&’ character (ASCII code 38), even if empty:
-o	The HTTP request method used to send the request. The value MUST be uppercase, i.e. “GET” or “POST”. 
-o	The request URL from section 5.3.2
-o	The base parameter string from section 5.3.3
-1.3.5	**HMAC-SHA256**
--	The HMAC-SHA256 signature method uses the HMAC-SHA256 signature algorithm as defined in [RFC2104] .
-o	_text: _Base Signature String (section 5.3.4)
-o	_key:_ Concatenated values (each first encoded per parameter encoding, see section 5.2) of the _Application Secret _(or the _Device Secret_ respectively) and the _(Unauthorized) Access Token/Secret_, separated by an ‘&’ character (ASCII code 38)
-o	For _Unauthorized Access Token _request calls (i.e. for calls where there is no (unauthorized) access token available) the secret-string consists of the _Application Secret _(or the _Device Secret_ respectively) followed by a ‘&’ character (ASCII code 38)
--	oauth_signature is set to the calculated digest octet string, first base64-encoded per [RFC2045]  , then URL-encoded per parameter encoding (see section 5.2). 
-1.4	**Authorization Header**
--	Finally all values need to be put into the OAuth Authorization header. 
--	**The Signature String must be Base64 Encoded.**
--	For each parameter, the name is immediately followed by an ‘=’ character (ASCII code 61), a ‘”’ character (ASCII code 34), the parameter value (MAY be empty), and another ‘”’ character (ASCII code 34). 
--	Parameters are separated by a comma character (ASCII code 44) and OPTIONAL linear whitespace per [RFC2617].  
--	Other (e.g. _VitaDock_ related) parameters MUST NOT be used the HTTP Authorization header (they are calculated within the signature, though)
+- The `oauth_nonce` in combination with the `oauth_timestamp` allows _VitaDock Online_ to verify that a request has never been made before and helps prevent replay attacks. 
+- A `oauth_nonce` is a random string (36 characters, e.g. a UUID), uniquely generated for each request. 
+- The `oauth_timestamp` is expressed in the number of milliseconds since January 1, 1970 00:00:00 UTC. 
+- The `oauth_timestamp` value MUST be a positive integer and MUST be equal or greater than the `oauth_timestamp` used in previous requests.
+- For each request the _Consumer_ must generate a nonce value that is unique in combination with that `oauth_timestamp`.
+
+## Encoding
+
+- Hexadecimal characters in encodings must be upper case 
+- Text names and values must be encoded as UTF-8 octets before percent-encoding them per [RFC3629](http://tools.ietf.org/html/rfc3629)
+- All characters except ([A-Z,a-z,0-9,’-‘,’.’,’_’,’~’]) must be encoded
+
+**Please note** that there are existing libraries that do the encoding (e.g. `java.net.URLEncoder`) but that their implementations might differ. For example some libraries do not encode apostrophe (‘) into %27. E.g. “I’m sick” needs to be encoded into “I%27m+sick”.
+
+## Base Parameter String**
+
+The parameters are normalized into a single string as follows: 
+
+- HTTP GET parameters are sorted by name, using lexicographical byte value ordering
+- All parameters are concatenated in their sorted order into a single string. 
+- For each parameter, the name is separated from the corresponding value by an ‘=’ character (ASCII code 61), even if the value is empty. 
+- Each name-value pair is separated by an ‘&’ character (ASCII code 38).
+
+The following parameters are used (**ordered alphabetically!**):
+
+- `date_since` (optional, for loading/syncing entries)
+- `id` (for changing entries)
+- `max` (optional, for loading/syncing entries)
+- `oauth_consumer_key` (_Application Token_ or _Device Token_ respectively)
+- `oauth_nonce`
+- `oauth_signature_method`
+- `oauth_timestamp`
+- `oauth_token` (_Unauthorized Access Token_ or _Access Token_ respectively)
+- `oauth_verifier` (_Verifier Token_ for Request Access POSTs)
+- `oauth_version` (1.0)
+- `start` (optional, for loading/syncing entries)
+
+Finally the string is encoded (see above).
+
+## Request URL
+
+- The URL used in the _Signature Base String_ MUST include the scheme, authority, and path, and MUST exclude the query and fragment as defined by [RFC3986] section 3. 
+- The URL scheme and authority MUST be lowercase and include the port number; http default port 80 and https default port 443 MUST be excluded. 
+- Finally the string is URL encoded 
+
+**Example**: The request `https://cloud.vitadock.com/data/thermodocks/sync?max=100&date_since=0` would be included in the _Signature Base String_ as `https%3A%2F%2Fcloud.vitadock.com%2Fdata%2Fthermodocks%2Fsync`
+
+## Signature Base String
+
+The following items MUST be concatenated **in order** into a single string. Each item is separated by an ‘&’ character (ASCII code 38), even if empty:
+
+- The HTTP request method used to send the request. The value MUST be uppercase, i.e. “GET” or “POST”. 
+- The encoded request URL
+- The base parameter string
+
+## Signature
+
+The `oauth_signature` is constructed from the _Signature Base String_ and encrypted using strings only known to the _Consumer_ and _VitaDock Online_ (the secrets) as follows:
+
+- The `oauth_signature` is calculated using the HMAC-SHA256 signature method (as defined in [RFC2104](http://www.ietf.org/rfc/rfc2104.txt)).
+  - _text_: _Base Signature String_
+  - _key_: Concatenated values (each first encoded per parameter encoding) of the _Application Secret _(or the _Device Secret_ respectively) and the _(Unauthorized) Access Secret_, separated by an ‘&’ character (ASCII code 38)
+  - For _Unauthorized Access Token_ request calls (i.e. for calls where there is no _(Unauthorized) Access Token_ available yet) the secret string consists of the _Application Secret_ (or the _Device Secret_ respectively) ending with a ‘&’ character (ASCII code 38)
+  - `oauth_signature` is set to the calculated digest octet string, base64-encoded per [RFC2045](http://www.ietf.org/rfc/rfc2045.txt), then URL-encoded (see above). 
 
 
+## Authorization Header
 
-# Example (data storage) with encoding
+- Finally all values need to be put into the OAuth Authorization header. 
+- The Authorization header has to start with “OAuth” and has to be put into a HTTP header variable called "Authorization"
+- For each parameter, the name is immediately followed by an ‘=’ character (ASCII code 61), a ‘"’ character (ASCII code 34), the parameter value (MAY be empty), and another ‘"’ character (ASCII code 34). 
+- Parameters are separated by a comma character (ASCII code 44) and OPTIONAL linear whitespace per [RFC2617].  
+- Other parameters (e.g. GET parameters) MUST NOT be used the HTTP Authorization header (they are used for the signature calculation, though)
+
+
+## Example (data storage) with encoding
 
 
 ### Example data
