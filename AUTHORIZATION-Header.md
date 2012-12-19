@@ -1,43 +1,41 @@
-1	**Authorization Header**
-1.1	**Introduction**
--	Many requests demand an authorization header consisting of several parameters. The following sections describe how to build and sign the header with a secret.
+## Introduction
+
+Many requests demand an authorization header consisting of several parameters. The following sections describe how to build and sign the header with a secret.
+
 -	All HTTP requests with an Authorization Header need to be
 o	single-part
 o	Content-Type: application/x-www-form-urlencoded
-o	Content-Type: application/json;charset=utf-8
-	(For JSON array calls)
+o	Content-Type: application/json;charset=utf-8 (for JSON array calls)
 -	The Authorization header has to start with “OAuth”
 
->
-1.2	**Parameter encoding**
--	parameter names and values are case sensitive
--	parameters must not appear more than once per request, and are required unless otherwise noted
--	hexadecimal characters in encodings must be upper case 
--	text names and values must be encoded as UTF-8 octets before percent-encoding them per RFC3629 
--	all characters except ([A-Z,a-z,0-9,’-‘,’.’,’_’,’~’]) must be encoded
+## Parameter encoding
+
+-	Parameter names and values are **case sensitive**
+-	Parameters **must not appear more than once** per request
+-       All parameters are required unless otherwise noted
+-	Hexadecimal characters in encodings must be upper case 
+-	Text names and values must be encoded as UTF-8 octets before percent-encoding them per RFC3629 
+-	All characters except ([A-Z,a-z,0-9,’-‘,’.’,’_’,’~’]) must be encoded
 -	There are libraries that implement parameter encoding (e.g. URLEncode)
-o	**Please note** that existing implementations/libraries might differ, for example some libraries do not encode apostrophe (‘) into %27
--	**Example**: “I’m sick”
-o	“I%27m+sick”
+o	**Please note** that existing implementations/libraries might differ, for example some libraries do not encode apostrophe (‘) into %27. E.g. “I’m sick” needs to be encoded into “I%27m+sick”.
 
->
-1.3	**Signing**
--	Some of the requests have to be signed with a secret. 
--	The signature becomes part of the OAuth Authorization header (see section 5.4).
--	The signature is constructed from a number of parameters of the HTTP Request (the signature base string, see section 5.3.4) and encrypted using a secret string only known to the _Consumer_ and _VitaDock Online Server _(see section 5.3.5). 
-o	The parameters include a timestamp and a random string (see section 5.3.1) to ensure the uniqueness of the call.
-	This way the _VitaDock Online Server_ can establish that the request comes from a trusted source by preventing a _Man-in-the-Middle Attack _where the _Attacker_ simply repeats the call he has intercepted.
+## Signing
 
->
-1.3.1	**  Nonce and Timestamp**
--	Unless otherwise specified by the _VitaDock Online Server_, the timestamp is expressed in the number of seconds since January 1, 1970 00:00:00 GMT. 
--	The timestamp value MUST be a positive integer and MUST be equal or greater than the timestamp used in previous requests.  
--	A timestamp in the request reduces the possibility that old requests reused and repeated. This way an _Attacker_ has only little time to act. 
--	The _Consumer_ MUST then generate a Nonce value that is unique for all requests with that timestamp.
--	A nonce is a random string (UUID), uniquely generated for each request. 
--	The nonce allows the _VitaDock Online Server_ to verify that a request has never been made before and helps prevent replay attacks when requests are made over a non-secure channel (such as HTTP). 
-1.3.2	**Construct Request URL**
--	The Signature Base String includes the request absolute URL, tying the signature to a specific endpoint. The URL used in the Signature Base String MUST include the scheme, authority, and path, and MUST exclude the query and fragment as defined by [RFC3986] section 3. 
+-	Most of the requests have to be signed with a signature. 
+-	The signature becomes part of the OAuth Authorization header.
+-	The signature is constructed from a number of parameters of the HTTP Request (the _Signature Base String_) and encrypted using strings only known to the _Consumer_ and _VitaDock Online_. 
+o	The parameters include a timestamp (`oauth_timestamp`) and a random string (`oauth_nonce`) to ensure the uniqueness of the call. This way _VitaDock Online_ can establish that the request comes from a trusted source by preventing a _Man-in-the-Middle Attack_ where the _Attacker_ simply repeats the call he has intercepted.
+
+## Nonce and Timestamp
+-	The nonce in combination with the timestamp allows _VitaDock Online_ to verify that a request has never been made before and helps prevent replay attacks. 
+-	The timestamp is expressed in the number of milliseconds since January 1, 1970 00:00:00 UTC. 
+-	The timestamp value MUST be a positive integer and MUST be equal or greater than the timestamp used in previous requests.
+-	For each request the _Consumer_ must generate a nonce value that is unique in combination with that timestamp.
+-	A nonce is a random string (36 characters, e.g. a UUID), uniquely generated for each request. 
+-	A timestamp in the request reduces the possibility that old requests are reused and repeated. This way an _Attacker_ has only little time to act.
+
+## Construct Request URL
+-	The _Signature Base String_ includes the request absolute URL, tying the signature to a specific endpoint. The URL used in the Signature Base String MUST include the scheme, authority, and path, and MUST exclude the query and fragment as defined by [RFC3986] section 3. 
 -	The URL scheme and authority MUST be lowercase and include the port number; http default port 80 and https default port 443 MUST be excluded. 
 -	Finally the string is encoded according to section 5.2
 -	**Example:** 
@@ -92,31 +90,38 @@ o	For _Unauthorized Access Token _request calls (i.e. for calls where there is n
 -	Parameters are separated by a comma character (ASCII code 44) and OPTIONAL linear whitespace per [RFC2617].  
 -	Other (e.g. _VitaDock_ related) parameters MUST NOT be used the HTTP Authorization header (they are calculated within the signature, though)
 
-> 
-1.5	**Example**
-1.5.1.1	**Example (data storage) with encoding:**
 
 
-**
-****Example data:**
--	**Application token: **wqR6Tu245t1VVPViJTJGvcf2AkW3G06niYsn655AG3umZS3s6E6fAXvSkiEhrYTm
--	**Application secret: **WSc3hplyunPa4SgLncJFKthZWZTdsJy4uZFXEgJ308GCnZq3eY1xGeJVJWUePGhp
--	**Access token: **lhk9JJzgtTDgid0Ap907mwePhCDBLl77n0oAub1vK4UGxUWmeyzv6CMu8qXVzgPm
--	**Access secret: **NGoX2eGMs3JR2LLZ9uegtZJk6K7pZFppX0D85gaxDw3pyA07ppp8Wd7UsN4SyXta
--	**Nonce: **BaVklb7k6XI1bfAztAAg2XRTZ4C0Ayjo96BM
--	**Timestamp: **1354797247429
--	**JSON data: **[{"activityStatus":0,"arrhythmic":1,"diastole":67,"diastoleTargetMax":90,"diastoleTargetMin":60,"measurementDate":1354710847398,"moduleSerialId":"[Autogenerated Item]","mood":0,"note":"","pulse":105,"pulseTargetMax":200,"pulseTargetMin":60,"systole":161,"systoleTargetMax":140,"systoleTargetMin":90,"type":0},{"activityStatus":3,"arrhythmic":0,"diastole":65,"diastoleTargetMax":90,"diastoleTargetMin":60,"measurementDate":1354538047398,"moduleSerialId":"[Autogenerated Item]","mood":1,"note":"","pulse":86,"pulseTargetMax":200,"pulseTargetMin":60,"systole":170,"systoleTargetMax":140,"systoleTargetMin":90,"type":0}]
-**
-****Base Parameter String (before encoding):**
+# Example (data storage) with encoding
 
-oauth_consumer_key=wqR6Tu245t1VVPViJTJGvcf2AkW3G06niYsn655AG3umZS3s6E6fAXvSkiEhrYTm&oauth_nonce=BaVklb7k6XI1bfAztAAg2XRTZ4C0Ayjo96BM&oauth_signature_method=HMAC-SHA256&oauth_timestamp=1354797247429&oauth_token=lhk9JJzgtTDgid0Ap907mwePhCDBLl77n0oAub1vK4UGxUWmeyzv6CMu8qXVzgPm&oauth_version=1.0a&[{"activityStatus":0,"arrhythmic":1,"diastole":67,"diastoleTargetMax":90,"diastoleTargetMin":60,"measurementDate":1354710847398,"moduleSerialId":"[Autogenerated Item]","mood":0,"note":"","pulse":105,"pulseTargetMax":200,"pulseTargetMin":60,"systole":161,"systoleTargetMax":140,"systoleTargetMin":90,"type":0},{"activityStatus":3,"arrhythmic":0,"diastole":65,"diastoleTargetMax":90,"diastoleTargetMin":60,"measurementDate":1354538047398,"moduleSerialId":"[Autogenerated Item]","mood":1,"note":"","pulse":86,"pulseTargetMax":200,"pulseTargetMin":60,"systole":170,"systoleTargetMax":140,"systoleTargetMin":90,"type":0}] 
-**
-****Base Signature String:**
 
-POST&https%3A%2F%2Fcloud.vitadock.com%2Fdata%2Fcardiodocks%2Farray&oauth_consumer_key%3DwqR6Tu245t1VVPViJTJGvcf2AkW3G06niYsn655AG3umZS3s6E6fAXvSkiEhrYTm%26oauth_nonce%3DBaVklb7k6XI1bfAztAAg2XRTZ4C0Ayjo96BM%26oauth_signature_method%3DHMAC-SHA256%26oauth_timestamp%3D1354797247429%26oauth_token%3Dlhk9JJzgtTDgid0Ap907mwePhCDBLl77n0oAub1vK4UGxUWmeyzv6CMu8qXVzgPm%26oauth_version%3D1.0a%26%5B%7B%22activityStatus%22%3A0%2C%22arrhythmic%22%3A1%2C%22diastole%22%3A67%2C%22diastoleTargetMax%22%3A90%2C%22diastoleTargetMin%22%3A60%2C%22measurementDate%22%3A1354710847398%2C%22moduleSerialId%22%3A%22%5BAutogenerated+Item%5D%22%2C%22mood%22%3A0%2C%22note%22%3A%22%22%2C%22pulse%22%3A105%2C%22pulseTargetMax%22%3A200%2C%22pulseTargetMin%22%3A60%2C%22systole%22%3A161%2C%22systoleTargetMax%22%3A140%2C%22systoleTargetMin%22%3A90%2C%22type%22%3A0%7D%2C%7B%22activityStatus%22%3A3%2C%22arrhythmic%22%3A0%2C%22diastole%22%3A65%2C%22diastoleTargetMax%22%3A90%2C%22diastoleTargetMin%22%3A60%2C%22measurementDate%22%3A1354538047398%2C%22moduleSerialId%22%3A%22%5BAutogenerated+Item%5D%22%2C%22mood%22%3A1%2C%22note%22%3A%22%22%2C%22pulse%22%3A86%2C%22pulseTargetMax%22%3A200%2C%22pulseTargetMin%22%3A60%2C%22systole%22%3A170%2C%22systoleTargetMax%22%3A140%2C%22systoleTargetMin%22%3A90%2C%22type%22%3A0%7D%5D
-**
-****Authorization Header:**
+### Example data
+
+-	`oauth_consumer_key`: wqR6Tu245t1VVPViJTJGvcf2AkW3G06niYsn655AG3umZS3s6E6fAXvSkiEhrYTm
+-	**Application secret**: WSc3hplyunPa4SgLncJFKthZWZTdsJy4uZFXEgJ308GCnZq3eY1xGeJVJWUePGhp
+-	`oauth_token`: K8evlEFc0W3PntZfuF23Jx9tB8qc0u5q6yztX0Xq4n5irDsxbwAvdyv0TxjZ0A3S
+-	`oauth_token_secret`: V7yPZ3JLLGqsTsBBGrxkSwpbMkZ1pnKP0rmzxkEhkZ3d4n0Pkvofux9XDqFE5V8J
+-	`oauth_nonce`: k4VdSylUXSZs4OCsOGlaazDTte89Jkwg3Mzw
+-	`oauth_timestamp`: 1355927338155
+-	**JSON data**: [{"activityStatus":1,"bodyTemperature":36.8,"bodyTemperatureTargetMax":37.8,"bodyTemperatureTargetMin":35.9,"id":null,"measurementDate":1355840936967,"moduleSerialId":"[Autogenerated Item]","mood":0,"note":""},{"activityStatus":1,"bodyTemperature":36.91555,"bodyTemperatureTargetMax":37.8,"bodyTemperatureTargetMin":35.9,"id":null,"measurementDate":1355927336968,"moduleSerialId":"[Autogenerated Item]","mood":1,"note":""}]
 
 
 
-Authorization : OAuth oauth_consumer_key="wqR6Tu245t1VVPViJTJGvcf2AkW3G06niYsn655AG3umZS3s6E6fAXvSkiEhrYTm",oauth_signature_method="HMAC-SHA256",oauth_timestamp="1354797247429",oauth_nonce="BaVklb7k6XI1bfAztAAg2XRTZ4C0Ayjo96BM",oauth_token="lhk9JJzgtTDgid0Ap907mwePhCDBLl77n0oAub1vK4UGxUWmeyzv6CMu8qXVzgPm",oauth_version="1.0a",oauth_signature="MjI3Nzc0MDZkNDQ5Y2MwNzFlNWIzMWUzMjBkN2IzNjM5MzdlNzQyZTEyOGRiMDljZTNiNzhlNGUyNGNhYjliMA%3D%3D"**  
+### Base Parameter String (before encoding)
+
+    oauth_consumer_key=wqR6Tu245t1VVPViJTJGvcf2AkW3G06niYsn655AG3umZS3s6E6fAXvSkiEhrYTm&oauth_nonce=k4VdSylUXSZs4OCsOGlaazDTte89Jkwg3Mzw&oauth_signature_method=HMAC-SHA256&oauth_timestamp=1355927338155&oauth_token=K8evlEFc0W3PntZfuF23Jx9tB8qc0u5q6yztX0Xq4n5irDsxbwAvdyv0TxjZ0A3S&oauth_version=1.0&[{"activityStatus":1,"bodyTemperature":36.8,"bodyTemperatureTargetMax":37.8,"bodyTemperatureTargetMin":35.9,"id":null,"measurementDate":1355840936967,"moduleSerialId":"[Autogenerated Item]","mood":0,"note":""},{"activityStatus":1,"bodyTemperature":36.91555,"bodyTemperatureTargetMax":37.8,"bodyTemperatureTargetMin":35.9,"id":null,"measurementDate":1355927336968,"moduleSerialId":"[Autogenerated Item]","mood":1,"note":""}]
+
+
+### Base Signature String
+
+    POST&https%3A%2F%2Fcloud.vitadock.com%2Fdata%2Fthermodocks%2Farray&oauth_consumer_key%3DwqR6Tu245t1VVPViJTJGvcf2AkW3G06niYsn655AG3umZS3s6E6fAXvSkiEhrYTm%26oauth_nonce%3Dk4VdSylUXSZs4OCsOGlaazDTte89Jkwg3Mzw%26oauth_signature_method%3DHMAC-SHA256%26oauth_timestamp%3D1355927338155%26oauth_token%3DK8evlEFc0W3PntZfuF23Jx9tB8qc0u5q6yztX0Xq4n5irDsxbwAvdyv0TxjZ0A3S%26oauth_version%3D1.0%26%5B%7B%22activityStatus%22%3A1%2C%22bodyTemperature%22%3A36.8%2C%22bodyTemperatureTargetMax%22%3A37.8%2C%22bodyTemperatureTargetMin%22%3A35.9%2C%22id%22%3Anull%2C%22measurementDate%22%3A1355840936967%2C%22moduleSerialId%22%3A%22%5BAutogenerated+Item%5D%22%2C%22mood%22%3A0%2C%22note%22%3A%22%22%7D%2C%7B%22activityStatus%22%3A1%2C%22bodyTemperature%22%3A36.91555%2C%22bodyTemperatureTargetMax%22%3A37.8%2C%22bodyTemperatureTargetMin%22%3A35.9%2C%22id%22%3Anull%2C%22measurementDate%22%3A1355927336968%2C%22moduleSerialId%22%3A%22%5BAutogenerated+Item%5D%22%2C%22mood%22%3A1%2C%22note%22%3A%22%22%7D%5D
+
+
+### HTTP Request
+
+**Request POST URL**: https://cloud.vitadock.com/data/thermodocks/array
+
+    Authorization : OAuth oauth_consumer_key="wqR6Tu245t1VVPViJTJGvcf2AkW3G06niYsn655AG3umZS3s6E6fAXvSkiEhrYTm",oauth_signature_method="HMAC-SHA256",oauth_timestamp="1355927338155",oauth_nonce="k4VdSylUXSZs4OCsOGlaazDTte89Jkwg3Mzw",oauth_token="K8evlEFc0W3PntZfuF23Jx9tB8qc0u5q6yztX0Xq4n5irDsxbwAvdyv0TxjZ0A3S",oauth_version="1.0",oauth_signature="z0OnBosGbIa0pnO2cCFw2%2BgZF2bIhkCWEmggnazDzQU%3D"
+    Content-Type : application/json;charset=utf-8
+
+    Response: ["487d252e-d60c-4e3f-ac49-e350ed175160","15fab1f9-4c78-444d-953f-23c33dee7838"]
