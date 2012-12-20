@@ -32,7 +32,7 @@ _Figure 1_ - Subscription process
 
 ***
 
-# Subscription process <a name="2" />
+# Unsubscription process <a name="2" />
 
 ![Unsubscription business process](images/architecture/unsubscription.png)
 _Figure 2_ - Unsubscription process
