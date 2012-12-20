@@ -1,5 +1,6 @@
 ***
-![Request mobile permission](images/oauth/Public_RequestPermission.png)
+
+![Request permission](images/oauth/Public_RequestPermission.png)
 
 _Figure 1_ - Example for implementation within a web site project
 
