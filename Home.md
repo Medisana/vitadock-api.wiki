@@ -1,10 +1,10 @@
 ***
 
-![Request permission](https://raw.github.com/wiki/Medisana/vitadock-api/images/oauth/Public_RequestPermission_small.png)
-_Figure 1_ - Example for implementation within a web site project
-
-
 Welcome to the description of the VitaDock® Online API. This API allows software developers to connect their desktop or mobile application to VitaDock® Online. Here are the major steps you need to take:
+
+![Request permission](images/oauth/Public_RequestPermission_small.png)
+
+_Figure 1_ - Example for implementation within a web site project
 
 - First please take a look at the [definitions](wiki/Definitions).
 
