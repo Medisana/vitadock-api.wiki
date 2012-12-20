@@ -1,4 +1,4 @@
-Welcome to the description of the VitaDock® Online API. This API allows software developers to connect their desktop or mobile application to VitaDock® Online. 
+Welcome to the description of the VitaDock® Online API. This API allows software developers to connect their desktop or mobile application to VitaDock® Online. Here are the major steps you need to take:
 
 - First please take a look at the [definitions](Definitions).
 
@@ -24,8 +24,7 @@ Welcome to the description of the VitaDock® Online API. This API allows softwar
 
 - More advanced business processes like subscription based services require closer communication between the systems. Please check out our information about our [monitoring interface](Monitoring-interface).
 
-
-
+In case you have any questions, feel free to contact us at [cloud@vitadock.com](mailto:cloud@vitadock.com?subject=API) :)
 
 
 
