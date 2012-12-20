@@ -3,27 +3,13 @@ Welcome to the description of the VitaDock® Online API. This API allows softwar
 
 First please take a look at the [definitions](Definitions).
 
-The connection information are available at our [Servers](Servers) description.
-
 To determine the needed time and effort to implement a connection we have compiled a brief [overview](OVERVIEW-development-steps) of the required development steps.
-
-
-<div id="wiki-content" class="has_rightbar">
-  <div class="markdown-body">
-  <ul>
-    <li>
-      <strong><a href="/Medisana/vitadock-api/wiki/AUTHORIZATION-Flow">AUTHORIZATION Flow</a></strong>
-    </li>
-    <li>
-      <strong><a href="/Medisana/vitadock-api/wiki/AUTHORIZATION-Header">AUTHORIZATION Header</a></strong>
-    </li>
-    <li>
-
-Access Tokens can become invalid, more about this issue can be found [here](AUTHORIZATION-Validity-of-Access-Tokens).
 
 After you have decided to try out our API, you first need to [create a new application](Creation-of-a-new-application).
 
-Finally, after you have acquired the _Access Token_, you can start communicating data. Please get familiar with our [general data model](DATA-MODEL) and our [CardioDock](DATA-MODEL-CardioDock), [GlucoDock](DATA-MODEL-GlucoDock), [TargetScale](DATA-MODEL-TargetScale), and [ThermoDock](DATA-MODEL-ThermoDock) modules.
+At its heart VitaDock Online uses Open Authentication. You will need to get familiar with the [authorization flow](AUTHORIZATION-Flow) as well as the generation of the [authorization header](AUTHORIZATION-Header).
+
+The connection information are available at our [Servers](Servers) description. You can communicate with the server using HTTP REST, please see 
 
 
     <li>
@@ -33,11 +19,16 @@ Finally, after you have acquired the _Access Token_, you can start communicating
       <strong><a href="/Medisana/vitadock-api/wiki/HTTP-REST-Authentication">HTTP REST Authentication</a></strong>
     </li>
     <li>
-      <strong><a href="/Medisana/vitadock-api/wiki/HTTP-REST-Data-retrieval">HTTP REST Data retrieval</a></strong>
-    </li>
-    <li>
-      <strong><a href="/Medisana/vitadock-api/wiki/HTTP-REST-Data-storage">HTTP REST Data storage</a></strong>
-    </li>
+
+Access Tokens can become invalid, more about this issue can be found [here](AUTHORIZATION-Validity-of-Access-Tokens).
+
+
+
+Finally, after you have acquired the _Access Token_, you can start communicating data. Please get familiar with our [general data model](DATA-MODEL) and our [CardioDock](DATA-MODEL-CardioDock), [GlucoDock](DATA-MODEL-GlucoDock), [TargetScale](DATA-MODEL-TargetScale), and [ThermoDock](DATA-MODEL-ThermoDock) modules. For data transfer you can use the HTTP REST interface for [data retrieval](HTTP-REST-Data-retrieval) and [data storage](HTTP-REST-Data-storage).
+
+
+
+
     <li>
       <strong><a href="/Medisana/vitadock-api/wiki/Mobile-and-Desktop-Applications">Mobile and Desktop Applications</a></strong>
     </li>
@@ -46,17 +37,12 @@ Finally, after you have acquired the _Access Token_, you can start communicating
     </li>
     <li>
 
-    </li>
-    <li>
 
 We all make small mistakes, if all fails please check out this [sample output](SAMPLE-OUTPUT-java-client-standalone) of the standalone JAVA client and compare it with the output of your own application.
 
 Security and trust is a big issue if you want to save or receive data from VitaDock Online. We have compiled a brief [security risk assessment](Security-Risk-Assessment) to give you an overview of the issues relating to Open Authentication.
 
-Business processes like subscription based services require closer communication between the systems. Please check out our future plans for an 
-
-      <strong><a href="/Medisana/vitadock-api/wiki/Unsubscription-(business-process)">Unsubscription (business process)</a></strong>
-
+Business processes like subscription based services require closer communication between the systems. Please check out our future plans for an [Unsubscription process](Unsubscription-(business-process)).
 
 
 
