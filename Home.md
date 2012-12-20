@@ -1,6 +1,6 @@
 ***
 
-![Request permission](https://raw.github.com/wiki/Medisana/vitadock-api/images/oauth/Public_RequestPermission.png)
+![Request permission](https://raw.github.com/wiki/Medisana/vitadock-api/images/oauth/Public_RequestPermission_small.png)
 _Figure 1_ - Example for implementation within a web site project
 
 
