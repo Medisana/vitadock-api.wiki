@@ -1,1 +1,0 @@
-![Unubscription business process](images/architecture/unsubscription.png)
