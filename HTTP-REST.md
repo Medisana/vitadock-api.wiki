@@ -1,3 +1,5 @@
+***
+
 # General
 -	POSTs of data arrays and data responses are JSON documents. It is recommended to use an existing JSON library implementation for the language you are programming in (see http://www.json.org).
 -	For JSON serialization/deserialization the server uses the JACKSON implementation for JSON, thus one-element-arrays are put into brackets [ ] as well.
