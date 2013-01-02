@@ -35,10 +35,9 @@ Access Token</i><br /><br />
 
 Please note:
 
+- For module fields please see wiki pages about the DATA MODEL 
 - module name is one of the following: "cardiodocks", "glucodockglucoses", "glucodockinsulins", "glucodockmeals", "targetscales" or "thermodocks"
-- *max*: To receive all data since a certain entry multiple accesses might be needed
-- date for *Data retrieval* refers to the measurement date (i.e. client time)
-- Date for *Data count* and *Data synchronization* refers to creation date (i.e. server time)
-- Format of returning field names does not contain underscores (i.e. e.g. "activityStatus" instead of "activity_status", "createdDate" instead of "created_date" etc.)
+- Your application should check incoming requests on your callback and subscription URL for proper Authorization Headers. This way you can ensure that the data comes from an authorized source and no third party abuses your service.
+- *module_id* refers to one of the following: 0:Cardiodock,  1:Glucodock (glucose), 2: Glucodock (insulin), 3: Glucodock (meal), 4: Targetscale, 5: Thermodock
 
 
