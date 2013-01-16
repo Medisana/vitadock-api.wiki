@@ -101,7 +101,7 @@ String
   code
   </td>
   <td>
-  <u>Postal code</u>
+  Postal code
   </td>
   <td> 
 String
