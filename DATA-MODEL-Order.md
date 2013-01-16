@@ -1,3 +1,5 @@
+_Please note that Mailings are only relevant for business-2-business cases where you want to track an order_
+
 ### Main values
 
 <table>
