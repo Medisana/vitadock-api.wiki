@@ -165,7 +165,7 @@ insulin
 Float
   </td>
   <td>
-  Range: 0-99.9units
+  Range: 0-50000g
   </td>
  </tr>
 </table> 
