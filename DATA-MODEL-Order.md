@@ -102,7 +102,7 @@ String
   <u>Postal code</u>
   </td>
   <td> 
-Integer
+String
   </td>
   <td>
    </td>
