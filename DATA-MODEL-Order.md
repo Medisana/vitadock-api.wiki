@@ -44,6 +44,22 @@ String
   International format
   </td>
  </tr>
+<tr>
+  <td>
+  <u>
+Email</u>
+  </td>
+  <td>
+email
+  </td>
+  <td>
+  </td>
+  <td>
+ String
+  </td>
+  <td>
+   </td>
+ </tr>
  <tr>
   <td>
   <u>
