@@ -30,5 +30,6 @@ _Figure 1_ - Example for implementation within a web site project
 
 In case you have any questions, feel free to contact us at [cloud@vitadock.com](mailto:cloud@vitadock.com?subject=API) :)
 
+[Here](http://hueniverse.com/2008/10/beginners-guide-to-oauth-part-iv-signing-requests/) is a little helper tool to calculate the OAuth Authorization header on your own.
 
 
