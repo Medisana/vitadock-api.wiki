@@ -9,6 +9,20 @@
 		<td><b> Comment</b></td>
 	</tr>
 	<tr>
+		<td>Activities</td>
+		<td>activities</td>
+		<td></td>
+		<td>Array</td>
+		<td>See [activity](wiki/DATA-MODEL-Activity)</td>
+	</tr>
+	<tr>
+		<td>Distances</td>
+		<td>distances</td>
+		<td></td>
+		<td>Array</td>
+		<td>See [distance](wiki/DATA-MODEL-Distance)</td>
+	</tr>
+	<tr>
 		<td><u> Active Score</u></td>
 		<td>active_score</td>
 		<td></td>
@@ -30,7 +44,7 @@
 		<td></td>
 	</tr>
 	<tr>
-		<td><u>Elevation</u></td>
+		<td>Elevation</td>
 		<td>elevation</td>
 		<td></td>
 		<td>Integer</td>
@@ -44,7 +58,7 @@
 		<td></td>
 	</tr>
 	<tr>
-		<td><u>Floors</u></td>
+		<td>Floors</td>
 		<td>floors</td>
 		<td></td>
 		<td>Integer</td>
@@ -72,7 +86,7 @@
 		<td></td>
 	</tr>
 	<tr>
-		<td><u>Steps</u></td>
+		<td>Steps</td>
 		<td>steps</td>
 		<td></td>
 		<td>Integer</td>
@@ -86,40 +100,39 @@
 		<td></td>
 	</tr>
 	<tr>
-		<td><u>Goal active score</u></td>
+		<td>Goal active score</td>
 		<td>goal_active_score</td>
 		<td></td>
 		<td>Integer</td>
 		<td></td>
 	</tr>
 	<tr>
-		<td><u>Goal calories out</u></td>
+		<td>Goal calories out</td>
 		<td>goal_calories_out</td>
 		<td></td>
 		<td>Integer</td>
 		<td></td>
 	</tr>
 	<tr>
-		<td><u>Goal distance</u></td>
+		<td>Goal distance</td>
 		<td>goal_distance</td>
 		<td></td>
 		<td>Integer</td>
 		<td></td>
 	</tr>
 	<tr>
-		<td><u>Goal floors</u></td>
+		<td>Goal floors</td>
 		<td>goal_floors</td>
 		<td></td>
 		<td>Integer</td>
 		<td></td>
 	</tr>
 	<tr>
-		<td><u>Goal steps</u></td>
+		<td>Goal steps</td>
 		<td>goal_steps</td>
 		<td></td>
 		<td>Integer</td>
 		<td></td>
 	</tr>
 </table>
-
 
