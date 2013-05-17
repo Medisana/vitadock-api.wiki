@@ -215,11 +215,10 @@ food_unit
   Unit for entering food (grams, carbs)
   </td>
   <td>
- 
-Integer
+ String
   </td>
   <td>
-  Range: 0-1 (grams, carbs)
+  "grams" or "carbs"
   </td>
  </tr>
 
