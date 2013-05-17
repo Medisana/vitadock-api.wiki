@@ -78,8 +78,7 @@ Float
 
  <tr>
   <td>
-  <u>
-Height unit</u>
+Height unit
   </td>
   <td>
 height_unit
