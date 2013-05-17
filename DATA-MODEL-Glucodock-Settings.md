@@ -34,7 +34,7 @@ Glucose measure unit</u>
 glucose_measure_unit
   </td>
   <td>
-  Glucose measure unit (mg/dL, mmol/L)
+  Glucose measure unit
   </td>
   <td>
  String
