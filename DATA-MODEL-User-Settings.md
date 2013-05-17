@@ -1,0 +1,97 @@
+### Main Values
+
+<table>
+ <tr>
+  <td>
+  <b>
+Friendly Name</b>
+  </td>
+  <td>
+  <b>
+Parameter name</b>
+  </td>
+  <td>
+  <b>
+Description</b>
+  </td>
+  <td>
+ <b>
+Type</b>
+  </td>
+  <td>
+  <b>
+Comment</b>
+  </td>
+ </tr>
+ <tr>
+  <td>
+Sex
+  </td>
+  <td>
+sex
+  </td>
+  <td>
+  Gender of the user
+  </td>
+  <td>
+ String
+  </td>
+  <td>
+  "male" or "female"
+  </td>
+ </tr>
+
+ <tr>
+  <td>
+Birthday
+  </td>
+  <td>
+birthday
+  </td>
+  <td>
+  Birthday of the user
+  </td>
+  <td>
+  Date
+  </td>
+  <td>
+  </td>
+ </tr>
+ <tr>
+  <td>
+Height
+  </td>
+  <td>
+height
+  </td>
+  <td>
+  Height of the user
+  </td>
+  <td>  
+Float
+  </td>
+  <td>
+  User setting
+  Range: 61-249cm / 2ft-8ft 2in
+  </td>
+ </tr>
+
+ <tr>
+  <td>
+  <u>
+Height unit</u>
+  </td>
+  <td>
+height_unit
+  </td>
+  <td>
+Unit of the height
+  </td>
+  <td>  
+Text
+  </td>
+  <td>
+  User setting "cm" or "ft - in"
+  </td>
+ </tr>
+</table>
