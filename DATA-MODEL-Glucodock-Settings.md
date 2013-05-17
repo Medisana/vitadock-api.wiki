@@ -37,12 +37,11 @@ glucose_measure_unit
   Glucose measure unit (mg/dL, mmol/L)
   </td>
   <td>
- 
-Integer
+ String
   </td>
   <td>
 User setting
-  Range: 0-1 (mg/dL, mmol/L)
+  "mg/dL" or "mmol/L"
   </td>
  </tr>
  <tr>
