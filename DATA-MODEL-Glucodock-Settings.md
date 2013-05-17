@@ -218,7 +218,7 @@ food_unit
  String
   </td>
   <td>
-  "grams" or "carbs"
+  User setting "grams" or "carbs"
   </td>
  </tr>
 
