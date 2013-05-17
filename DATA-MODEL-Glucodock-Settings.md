@@ -212,7 +212,7 @@ Food Unit</u>
 food_unit
   </td>
   <td>
-  Unit for entering food (grams, carbs)
+  Unit for entering food
   </td>
   <td>
  String
