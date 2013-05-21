@@ -1,3 +1,5 @@
+(access via thermodocks/settings)
+
 ### Main Values
 
 <table>
