@@ -78,13 +78,32 @@ Float
 
  <tr>
   <td>
-Height unit
+Stride
   </td>
   <td>
-height_unit
+stride
   </td>
   <td>
-Unit of the height
+Stride length
+  </td>
+  <td>  
+Float
+  </td>
+  <td>
+  User setting
+  Range: TODOcm / TODO ft in
+  </td>
+ </tr>
+
+ <tr>
+  <td>
+Length unit
+  </td>
+  <td>
+length_unit
+  </td>
+  <td>
+Unit of a length
   </td>
   <td>  
 Text
