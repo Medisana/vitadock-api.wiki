@@ -1,3 +1,5 @@
+(access via glucodocks/settings)
+
 ## GlucoDockGlucose Settings
 
 ### Main values
