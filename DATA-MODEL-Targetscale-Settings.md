@@ -1,3 +1,5 @@
+(access via targetscales/settings)
+
 ### Main Values
 
 <table>
