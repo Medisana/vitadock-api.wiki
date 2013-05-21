@@ -114,4 +114,21 @@ Text
   User setting "cm" or "ft - in"
   </td>
  </tr>
+<tr>
+  <td>
+Goal steps
+  </td>
+  <td>
+goal_steps
+  </td>
+  <td>
+Number of steps of the daily goal
+  </td>
+  <td>  
+Integer
+  </td>
+  <td>
+Range: TODO
+  </td>
+ </tr>
 </table>
