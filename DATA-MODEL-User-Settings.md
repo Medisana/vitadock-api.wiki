@@ -1,3 +1,5 @@
+(access via user/settings)
+
 ### Main Values
 
 <table>
