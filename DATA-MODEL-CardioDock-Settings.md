@@ -1,3 +1,5 @@
+(access via cardiodocks/settings)
+
 ### Main values
 
 <table>
