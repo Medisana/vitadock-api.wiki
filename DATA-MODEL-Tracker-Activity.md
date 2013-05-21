@@ -65,7 +65,7 @@ Integer
 
  <tr>
   <td>
-  Running Steps
+  <u>Running Steps</u>
   </td>
   <td>
   running_steps
@@ -82,7 +82,7 @@ Number of steps done running
  </tr>
  <tr>
   <td>
-  Distance
+<u>Distance</u>
   </td>
   <td>
   distance
@@ -99,7 +99,7 @@ Float
  </tr>
  <tr>
   <td>
-  Duration
+  <u>Duration</u>
   </td>
   <td>
   duration
@@ -116,7 +116,7 @@ Float
  </tr>
  <tr>
   <td>
-  Start time
+  <u>Start time</u>
   </td>
   <td>
   start_time
