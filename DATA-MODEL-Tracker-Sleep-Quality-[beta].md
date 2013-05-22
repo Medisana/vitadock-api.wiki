@@ -1,0 +1,45 @@
+(sub model of Tracker Sleep)
+
+### Main Values
+
+<table>
+ <tr>
+  <td>
+  <b>
+Friendly Name</b>
+  </td>
+  <td>
+  <b>
+Parameter name</b>
+  </td>
+  <td>
+  <b>
+Description</b>
+  </td>
+  <td>
+ <b>
+Type</b>
+  </td>
+  <td>
+  <b>
+Comment</b>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <u>Sleep quality</u>
+  </td>
+  <td>
+  sleep_quality
+  </td>
+  <td>
+  Sleep quality (number of movements / 2), lower is better
+  </td>
+  <td>
+ Integer
+  </td>
+  <td>
+Number of movements / 2, e.g. 0 (deep sleep, 0-1 movements), 1-2 (2-5 movements), 3-10 (6-21 movements), 11 (bad sleep, 22+ movements)
+  </td>
+ </tr>
+</table>
