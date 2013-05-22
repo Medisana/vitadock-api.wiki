@@ -1,3 +1,5 @@
+(sub model of ActivityDock)
+
 ### Main values
 
 <table>
