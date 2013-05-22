@@ -37,10 +37,10 @@ sleep_quality
 Sleep quality (number of movements / 2), lower is better
   </td>
   <td>
- Integer
+ Array of Integers
   </td>
   <td>
-Number of movements / 2, e.g. 0 (deep sleep, 0-1 movements), 1-2 (2-5 movements), 3-10 (6-21 movements), 11 (bad sleep, 22+ movements)
+Number of movements / 2, e.g. 0 (deep sleep, 0-1 movements), 1-2 (2-5 movements), 3-10 (6-21 movements), 11 (bad sleep, 22+ movements). E.g. [0, 5, 11, 21, 22, 22, 5, 2], one entry for each 2 minutes
   </td>
  </tr>
  <tr>
