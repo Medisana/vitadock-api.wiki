@@ -4,6 +4,7 @@
 <tr><th>Type</th><th>Description</th><th>Format</th><th>Example</th></tr>
 <tr><td>GUID</td><td>36 characters</td><td>Standard GUID/UUID format</td><td>936DA01F-9ABD-4D9D-80C7-02AF85C822A8</td></tr>
 <tr><td>Date</td><td>Day</td><td>yyyy-MM-dd</td><td>e.g. 2013-05-17</td></tr>
+<tr><td>Datetime</td><td>Timestamp (UTC) in ms</td><td>Integer</td><td>e.g. 1342110577428 for Thu, 12 Jul 2012 18:29:37 GMT+2</td></tr>
 <tr><td>String</td><td> </td><td> </td><td>This is a string.</td></tr>
 <tr><td>Float</td><td> </td><td> </td><td>36.8</td></tr>
 <tr><td>Integer</td><td>non-negative number</td><td> </td><td>123</td></tr>
@@ -267,5 +268,4 @@ GlucoDockInsulin and GlucoDockMeal
 2.) 
 </sup>Does not apply for
 ThermoDock, CardioDock
-
 
