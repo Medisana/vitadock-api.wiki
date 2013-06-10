@@ -144,7 +144,7 @@ Comment</b>
   Insulin type name 2
   </td>
   <td>
-  insulin_type_name_2
+medicine2
   </td>
   <td>
   Name of insulin medicine (2<sup>nd</sup>)
