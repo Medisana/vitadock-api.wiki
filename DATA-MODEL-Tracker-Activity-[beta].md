@@ -37,7 +37,7 @@ calories
 Calories
   </td>
   <td>
- Integer
+ Float
   </td>
   <td>
   Range: TODO
