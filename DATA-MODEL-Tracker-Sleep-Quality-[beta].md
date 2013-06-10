@@ -33,13 +33,13 @@ Comment</b>
   sleep_quality
   </td>
   <td>
-  Sleep quality (number of movements / 2), lower is better
+  Sleep quality (number of movements / min), lower is better
   </td>
   <td>
  Integer
   </td>
   <td>
-Number of movements / 2, e.g. 0 (deep sleep, 0-1 movements), 1-2 (2-5 movements), 3-10 (6-21 movements), 11 (bad sleep, 22+ movements)
+Number of movements per minute, usually between 0 (deep sleep) and 11 (lots of movements, bad sleep)
   </td>
  </tr>
 
