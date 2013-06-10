@@ -25,76 +25,22 @@ Type</b>
 Comment</b>
   </td>
  </tr>
- <tr>
-  <td>
-  <u>
-Calories</u>
-  </td>
-  <td>
-calories
-  </td>
-  <td>
-Calories
-  </td>
-  <td>
- Float
-  </td>
-  <td>
-  Range: TODO
-  </td>
- </tr>
- <tr>
-  <td>
-  <u>
-Steps</u>
-  </td>
-  <td>
-steps
-  </td>
-  <td>
-Number of steps
-  </td>
-  <td>
- 
-Integer
-  </td>
-  <td>
-  Range: TODO
-  </td>
- </tr>
 
  <tr>
   <td>
-  <u>Running Steps</u>
+<u>Type</u>
   </td>
   <td>
-  running_steps
+  type
   </td>
   <td>
-Number of steps done running
-  </td>
-  <td>
- Integer
-  </td>
-  <td>
-  Range: TODO
-  </td>
- </tr>
- <tr>
-  <td>
-<u>Distance</u>
-  </td>
-  <td>
-  distance
-  </td>
-  <td>
-Distance walked/run
+Type of activity (sleep, idle, walk, run)
   </td>
   <td> 
-Float
+String
   </td>
   <td>
-  Range: TODO
+  "sleep", "idle", "walk", "run")
   </td>
  </tr>
  <tr>
