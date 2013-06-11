@@ -1,4 +1,4 @@
-(sub model of Tracker Sleep)
+(sub model of Tracker Sleep, contains no additional fields like measurementDate etc.)
 
 ### Main Values
 
