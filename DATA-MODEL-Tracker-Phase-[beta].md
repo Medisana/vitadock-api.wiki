@@ -60,20 +60,6 @@ String
   Range: 15-TODO minutes
   </td>
  </tr>
- <tr>
-  <td>
-  <u>Start time</u>
-  </td>
-  <td>
-  start_time
-  </td>
-  <td>
-Start time of activity
-  </td>
-  <td>
-Datetime
-  </td>
-  <td>
   
   </td>
  </tr>
