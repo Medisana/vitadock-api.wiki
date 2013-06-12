@@ -150,7 +150,7 @@ Number of movements per minute, usually between 0 (deep sleep) and 11 (lots of m
  Integer
   </td>
   <td>
-  Range: 15-TODO minutes
+  Range: 1-1440 minutes
   </td>
  </tr>
   
