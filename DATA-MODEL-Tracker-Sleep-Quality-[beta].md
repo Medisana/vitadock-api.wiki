@@ -68,10 +68,10 @@ Number of movements per minute, usually between 0 (deep sleep) and 11 (lots of m
   start_time
   </td>
   <td>
-Start time of sleep
+Start time of sleep (in minutes, starting at 0:00am of that day)
   </td>
   <td>
-Datetime
+Integer
   </td>
   <td>
   
