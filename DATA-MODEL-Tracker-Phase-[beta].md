@@ -43,6 +43,101 @@ String
   "sleep", "idle", "walk", "run")
   </td>
  </tr>
+
+<tr>
+  <td>
+  <u>
+Calories</u>
+  </td>
+  <td>
+calories
+  </td>
+  <td>
+Total number of calories of this phase
+  </td>
+  <td>
+ Float
+  </td>
+  <td>
+  Range: TODO
+  </td>
+ </tr>
+
+ <tr>
+  <td>
+  <u>
+Steps</u>
+  </td>
+  <td>
+steps
+  </td>
+  <td>
+Total number of steps of this phase
+  </td>
+  <td>
+ 
+Integer
+  </td>
+  <td>
+  Range: TODO
+  </td>
+ </tr>
+
+ <tr>
+  <td>
+  <u>Running Steps</u>
+  </td>
+  <td>
+  running_steps
+  </td>
+  <td>
+Total number of steps done running of this phase
+  </td>
+  <td>
+ Integer
+  </td>
+  <td>
+  Range: TODO
+  </td>
+ </tr>
+ <tr>
+  <td>
+<u>Distance</u>
+  </td>
+  <td>
+  distance
+  </td>
+  <td>
+Total distance walked/ran during of this phase
+  </td>
+  <td> 
+Float
+  </td>
+  <td>
+  Range: TODO
+  </td>
+ </tr>
+
+<tr>
+  <td>
+  <u>Sleep quality</u>
+  </td>
+  <td>
+  sleep_quality
+  </td>
+  <td>
+  Average sleep quality (number of movements / min), lower is better
+  </td>
+  <td>
+ Integer
+  </td>
+  <td>
+Number of movements per minute, usually between 0 (deep sleep) and 11 (lots of movements, bad sleep)
+  </td>
+ </tr>
+
+
+
  <tr>
   <td>
   <u>Duration</u>
