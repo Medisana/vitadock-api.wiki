@@ -46,8 +46,7 @@ String
 
 <tr>
   <td>
-  <u>
-Calories</u>
+Calories
   </td>
   <td>
 calories
@@ -65,8 +64,7 @@ Total number of calories of this phase
 
  <tr>
   <td>
-  <u>
-Steps</u>
+Steps
   </td>
   <td>
 steps
@@ -85,7 +83,7 @@ Integer
 
  <tr>
   <td>
-  <u>Running Steps</u>
+  Running Steps
   </td>
   <td>
   running_steps
@@ -102,7 +100,7 @@ Total number of steps done running of this phase
  </tr>
  <tr>
   <td>
-<u>Distance</u>
+Distance
   </td>
   <td>
   distance
@@ -120,7 +118,7 @@ Float
 
 <tr>
   <td>
-  <u>Sleep quality</u>
+  Sleep quality
   </td>
   <td>
   sleep_quality
