@@ -40,7 +40,7 @@ Type of activity (sleep, idle, walk, run)
 String
   </td>
   <td>
-  "sleep", "idle", "walk", "run")
+  "sleep", "idle", "walk", "run"
   </td>
  </tr>
 
