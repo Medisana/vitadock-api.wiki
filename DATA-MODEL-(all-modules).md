@@ -212,7 +212,7 @@ Integer
 Integer
   </td>
   <td>
-  0: before meal
+  0: no meal / before meal
   1: after meal
   </td>
  </tr>
