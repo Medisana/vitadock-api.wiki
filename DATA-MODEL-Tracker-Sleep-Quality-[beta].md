@@ -74,7 +74,7 @@ Start time of sleep (in minutes, starting at 0:00am of that day)
 Integer
   </td>
   <td>
-  
+  Range: 0-1439
   </td>
  </tr>
 </table>
