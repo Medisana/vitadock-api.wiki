@@ -1,4 +1,4 @@
-(access with tracker/phase)
+(sub model of Tracker Phase, contains no additional fields like measurementDate etc.)
 
 ### Main Values
 
