@@ -128,7 +128,7 @@ Integer
  Integer
   </td>
   <td>
-  Range: 15-1440 minutes
+  Range: 15-1440
   </td>
  </tr>
 </table>
