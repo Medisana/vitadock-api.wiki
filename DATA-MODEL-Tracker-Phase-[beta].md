@@ -127,7 +127,7 @@ Float
   Average sleep quality (number of movements / min), lower is better
   </td>
   <td>
- Integer
+ Float
   </td>
   <td>
 Number of movements per minute, usually between 0 (deep sleep) and 11 (lots of movements, bad sleep)
