@@ -42,24 +42,6 @@ Comment</b>
 Number of movements per minute, usually between 0 (deep sleep) and 11 (lots of movements, bad sleep)
   </td>
  </tr>
-
- <tr>
-  <td>
-  <u>Duration</u>
-  </td>
-  <td>
-  duration
-  </td>
-  <td>
-  Duration in minutes
-  </td>
-  <td>
- Integer
-  </td>
-  <td>
-  Range: 1-1440
-  </td>
- </tr>
  <tr>
   <td>
   <u>Start time</u>
@@ -75,6 +57,23 @@ Integer
   </td>
   <td>
   Range: 0-1439
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <u>Duration</u>
+  </td>
+  <td>
+  duration
+  </td>
+  <td>
+  Duration in minutes
+  </td>
+  <td>
+ Integer
+  </td>
+  <td>
+  Range: 1-1440
   </td>
  </tr>
 </table>
