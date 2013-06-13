@@ -1,4 +1,4 @@
-(access with tracker/activity)
+(sub model of Tracker Activity, contains no additional fields like measurementDate etc.)
 
 ### Main Values
 
