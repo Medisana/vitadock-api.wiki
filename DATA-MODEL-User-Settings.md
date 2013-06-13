@@ -108,7 +108,7 @@ length_unit
 Unit of a length
   </td>
   <td>  
-Text
+String
   </td>
   <td>
   User setting "cm" or "ft - in"
