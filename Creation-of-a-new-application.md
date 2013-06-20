@@ -2,7 +2,7 @@
 
 ### Test server
 
-* Register new account on the [production server](https://cloud.vitadock.com/signup).
+* Register new account on the [test server](https://vitaccloud.medisanaspace.com/signup).
 * Check the developer checkbox during registration
 
 ### Production server
