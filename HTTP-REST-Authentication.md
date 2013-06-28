@@ -19,22 +19,6 @@ oauth_token=[token]&oauth_token_secret=[secret]
 </tr>
 
 <tr>
-<td><b>Check if device id is already taken</b><br /><br />
-GET request</td><td></td>
-
-<td>
-https://cloud.vitadock.com/auth/devices/check<br /><br />
-<b>Additional URL parameter:</b><br />
-device_id=[internal hardware id]
-</td>
-
-<td>
-[id] (or null + 400 error if device id is already taken)
-</td>
-
-</tr>
-
-<tr>
 <td><b>Generate a unique device id (not necessary for the server, only if needed on the client side)</b><br /><br />
 GET request</td><td></td>
 
