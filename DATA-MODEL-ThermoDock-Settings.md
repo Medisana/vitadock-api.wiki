@@ -47,10 +47,11 @@ Unit for measuring temperature (Celcius, Fahrenheit)
  <tr>
   <td>
   <u>
-Temperature min</u>
+Body temperature
+  target min</u>
   </td>
   <td>
-temperature_min
+body_temperature_target_min
   </td>
   <td>
   Minimum value for optimal body
@@ -68,10 +69,11 @@ Float
  <tr>
   <td>
   <u>
-Temperature max</u>
+Body temperature
+  target max</u>
   </td>
   <td>
-temperature_max
+body_temperature_target_max
   </td>
   <td>
   Maximum value for optimal body
