@@ -85,7 +85,7 @@ Integer
   </td>
   <td>
   User setting
-  'true': off, 'false': on
+  'true': on, 'false': off
   </td>
  </tr>
 
@@ -106,7 +106,7 @@ Integer
   </td>
   <td>
   User setting
-  'true': off, 'false': on
+  'true': on, 'false': off
   </td>
  </tr>
 </table>
