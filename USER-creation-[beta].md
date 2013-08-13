@@ -1,4 +1,4 @@
-An application can create new users automatically. Instead of redirecting to a login page you simply do a POST against `desiredaccessrights/request` with an _Unauthorized Access Token_ and the user details in the header. You will then receive your verifier token on your callback URL and can proceed as usual _[or directly if you haven't set up a callback URL for the application]_<br />
+An application can create new users automatically. Instead of redirecting to a login page you simply do a POST against `desiredaccessrights/request` with an _Unauthorized Access Token_ and the user details in the header. You will then receive your verifier token on your callback URL and can proceed as usual _[or directly if you haven't set up a callback URL for the application]_.<br />
 
 
 <table>
