@@ -141,7 +141,7 @@ Float
   sleep_quality
   </td>
   <td>
-Average sleep quality per minute
+Total movements during that sleep
   </td>
   <td>
 Integer
