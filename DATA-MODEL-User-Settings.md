@@ -131,4 +131,22 @@ Integer
 Range: 0-99999
   </td>
  </tr>
+
+<tr>
+  <td>
+Body Weight
+  </td>
+  <td>
+body_weight
+  </td>
+  <td>
+Weight of the user
+  </td>
+  <td>  
+Integer
+  </td>
+  <td>
+Range: 30-200 (must not be NULL)
+  </td>
+ </tr>
 </table>
