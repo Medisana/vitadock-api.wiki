@@ -93,7 +93,7 @@ Float
   </td>
   <td>
   User setting
-  Range: TODOcm / TODO ft in
+  Range: 40-149 cm / 1,13-4,89 ft in
   </td>
  </tr>
 
@@ -128,7 +128,7 @@ Number of steps of the daily goal
 Integer
   </td>
   <td>
-Range: TODO
+Range: 0-99999
   </td>
  </tr>
 </table>
