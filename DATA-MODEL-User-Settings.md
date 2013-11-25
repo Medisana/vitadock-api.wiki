@@ -149,4 +149,39 @@ Integer
 Range: 30-200 (must not be NULL)
   </td>
  </tr>
+
+<tr>
+  <td>
+Goal calories
+  </td>
+  <td>
+goal_calories
+  </td>
+  <td>
+Goal calories / day
+  </td>
+  <td>  
+Integer
+  </td>
+  <td>
+  </td>
+ </tr>
+
+<tr>
+  <td>
+Goal sleep
+  </td>
+  <td>
+goal_sleep
+  </td>
+  <td>
+Goal number of minutes for sleep
+  </td>
+  <td>  
+Integer
+  </td>
+  <td>
+Range: 0-1440
+  </td>
+ </tr>
 </table>
