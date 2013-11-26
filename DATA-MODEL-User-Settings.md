@@ -128,7 +128,7 @@ Number of steps of the daily goal
 Integer
   </td>
   <td>
-Range: 0-99999
+Range: 0-99999 (default: 8000)
   </td>
  </tr>
 
@@ -140,13 +140,13 @@ Body Weight
 body_weight
   </td>
   <td>
-Weight of the user
+Weight of the user in kg
   </td>
   <td>  
 Integer
   </td>
   <td>
-Range: 30.0-999.9 (must not be NULL)
+Range: 30.0-999.9 (must not be NULL, default 70.0)
   </td>
  </tr>
 
@@ -164,6 +164,7 @@ Goal calories / day
 Integer
   </td>
   <td>
+(default 2000)
   </td>
  </tr>
 
@@ -181,7 +182,7 @@ Goal number of minutes for sleep
 Integer
   </td>
   <td>
-Range: 0-1440
+Range: 0-1440 (default: 480)
   </td>
  </tr>
 </table>
