@@ -146,7 +146,7 @@ Weight of the user
 Integer
   </td>
   <td>
-Range: 30-200 (must not be NULL)
+Range: 30.0-999.9 (must not be NULL)
   </td>
  </tr>
 
