@@ -133,6 +133,81 @@ Float
   </td>
  </tr>
 
+
+<tr>
+  <td>
+  <u>Excellent sleep quality duration</u>
+  </td>
+  <td>
+  excellent_sleep_quality_duration
+  </td>
+  <td>
+  Total sleep duration with an excellent sleep quality
+  </td>
+  <td>
+ Integer
+  </td>
+  <td>
+  Range: 2-1440 minutes
+  </td>
+ </tr>
+
+
+
+<tr>
+  <td>
+  <u>Good sleep quality duration</u>
+  </td>
+  <td>
+  good_sleep_quality_duration
+  </td>
+  <td>
+  Total sleep duration with a good sleep quality
+  </td>
+  <td>
+ Integer
+  </td>
+  <td>
+  Range: 2-1440 minutes
+  </td>
+ </tr>
+
+<tr>
+  <td>
+  <u>Medium sleep quality duration</u>
+  </td>
+  <td>
+  medium_sleep_quality_duration
+  </td>
+  <td>
+  Total sleep duration with a medium sleep quality
+  </td>
+  <td>
+ Integer
+  </td>
+  <td>
+  Range: 2-1440 minutes
+  </td>
+ </tr>
+
+<tr>
+  <td>
+  <u>Bad sleep quality duration</u>
+  </td>
+  <td>
+  bad_sleep_quality_duration
+  </td>
+  <td>
+  Total sleep duration with a bad sleep quality
+  </td>
+  <td>
+ Integer
+  </td>
+  <td>
+  Range: 2-1440 minutes
+  </td>
+ </tr>
+
  <tr>
   <td>
   <u>Sleep quality</u>
@@ -145,9 +220,6 @@ Total movements during that sleep
   </td>
   <td>
 Integer
-  </td>
-  <td>
-  
   </td>
  </tr>
 </table>
