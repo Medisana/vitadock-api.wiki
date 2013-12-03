@@ -148,7 +148,7 @@ Float
  Integer
   </td>
   <td>
-  Range: 2-1440 minutes
+  Range: TODO
   </td>
  </tr>
 
@@ -168,7 +168,7 @@ Float
  Integer
   </td>
   <td>
-  Range: 2-1440 minutes
+  Range: TODO
   </td>
  </tr>
 
@@ -186,7 +186,7 @@ Float
  Integer
   </td>
   <td>
-  Range: 2-1440 minutes
+  Range: TODO
   </td>
  </tr>
 
@@ -204,7 +204,7 @@ Float
  Integer
   </td>
   <td>
-  Range: 2-1440 minutes
+  Range: TODO
   </td>
  </tr>
 
