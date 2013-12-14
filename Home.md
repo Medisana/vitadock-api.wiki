@@ -1,13 +1,4 @@
-Welcome to the description of the VitaDock® Online API. This API allows software developers to connect their desktop or mobile application to VitaDock® Online. 
-
-Check out our google group for current status and API updates:
-
-https://groups.google.com/d/forum/vitadock-online
-
-https://groups.google.com/d/forum/vitadock-online-api
-
-
-Here are the major steps you need to take for your implementation:
+Welcome to the description of the VitaDock® Online API. This API allows software developers to connect their desktop or mobile application to VitaDock® Online. Here are the major steps you need to take for your implementation:
 
 ![Request permission](https://raw.github.com/wiki/Medisana/vitadock-api/images/oauth/Public_RequestPermission_small.png)
 
@@ -37,8 +28,18 @@ _Figure 1_ - Example for implementation within a web site project
 
 - More advanced business processes like subscription based services require closer communication between the systems. Please check out our information about our [monitoring interface](wiki/Monitoring-interface).
 
-In case you have any questions, feel free to contact us at [cloud@vitadock.com](mailto:cloud@vitadock.com?subject=API) :)
-
 [Here](http://hueniverse.com/2008/10/beginners-guide-to-oauth-part-iv-signing-requests/) is a little helper tool to calculate the OAuth Authorization header on your own.
 
 
+For current status and API updates, please subscribe to our google groups:
+https://groups.google.com/d/forum/vitadock-online
+https://groups.google.com/d/forum/vitadock-online-api
+
+There, we will announce current open issues, planned down times and planned API changes. Feel free to use these new groups to post your general or API questions.
+
+In case you have any questions, feel free to contact us at [developer@medisana.zendesk.com](mailto:developer@medisana.zendesk.com)! For critical issues, direct support is still available at [cloud@vitadock.com](mailto:cloud@vitadock.com)
+
+Best regards,
+
+Clemens Lode
+Software Architect VitaDock® Online
