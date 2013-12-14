@@ -1,4 +1,9 @@
-Welcome to the description of the VitaDock® Online API. This API allows software developers to connect their desktop or mobile application to VitaDock® Online. Here are the major steps you need to take:
+Welcome to the description of the VitaDock® Online API. This API allows software developers to connect their desktop or mobile application to VitaDock® Online. 
+
+Status updates and major changes are announced at our google group:
+https://groups.google.com/d/forum/vitadock-online
+
+Here are the major steps you need to take for your implementation:
 
 ![Request permission](https://raw.github.com/wiki/Medisana/vitadock-api/images/oauth/Public_RequestPermission_small.png)
 
