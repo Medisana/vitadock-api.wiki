@@ -1,7 +1,11 @@
 Welcome to the description of the VitaDock® Online API. This API allows software developers to connect their desktop or mobile application to VitaDock® Online. 
 
-Status updates and major changes are announced at our google group:
+Check out our google group for current status and API updates:
+
 https://groups.google.com/d/forum/vitadock-online
+
+https://groups.google.com/d/forum/vitadock-online-api
+
 
 Here are the major steps you need to take for your implementation:
 
