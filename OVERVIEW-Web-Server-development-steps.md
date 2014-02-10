@@ -22,10 +22,10 @@
 
 ### Permission request web application
 ![Request permission](images/oauth/Public_RequestPermission.png) <a name="1"/>
-_Figure 1_ - Data access with a web application
+_Figure 1_ - Request permission with a web application
 
 ### Data transfer web application
 ![Request data](images/oauth/Public_RequestData.png) <a name="2"/>
-_Figure 2_ - Request permission with a web application
+_Figure 2_ - Data access with a web application
 
 Example code for a various implementations is available at [Medisana GitHub](https://github.com/Medisana/).
