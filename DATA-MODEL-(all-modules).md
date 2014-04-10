@@ -108,6 +108,25 @@ DateTime
  <tr>
   <td>
  
+Version
+  </td>
+  <td>
+  version
+  </td>
+  <td>
+Specifies the number of changes on this entry
+  </td>
+  <td>
+ 
+Integer
+  </td>
+  <td>
+1: Initial version
+  </td>
+ </tr>
+ <tr>
+  <td>
+ 
 Active flag
   </td>
   <td>
