@@ -27,8 +27,7 @@ Comment</b>
  </tr>
  <tr>
   <td>
-  <u>
-Saturation target min</u>
+Saturation target min
   </td>
   <td>
 saturation_target_min
@@ -46,8 +45,7 @@ saturation_target_min
  </tr>
  <tr>
   <td>
-  <u>
-Saturation target max</u>
+Saturation target max
   </td>
   <td>
 saturation_target_max
