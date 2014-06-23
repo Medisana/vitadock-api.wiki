@@ -28,7 +28,7 @@ Comment</b>
  <tr>
   <td>
   <u>
-Oxygen saturation target min</u>
+Saturation target min</u>
   </td>
   <td>
 saturation_target_min
