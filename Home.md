@@ -10,7 +10,7 @@ _Figure 1_ - Example for implementation within a web site project
 
 - We have also prepared some [sample code](https://github.com/Medisana/vitadock-api) (currently JAVA, we will add PHP, ObjectiveC etc. later) for you to look at.
 
-- Check out our [webclient](https://vitacloud.medisanaspace.com/webclient/) to test the Open Authentication handshaking and to generate random data.
+- Check out our [webclient](https://vitacloud.medisanaspace.com/webclient/) to test the Open Authentication handshaking and to generate random data (currently only available for the vitacloud.medisanaspace.com test server).
 
 - Check out this [sample output](wiki/SAMPLE-OUTPUT-java-client-standalone) of the standalone JAVA client and compare it with the output of your own application.
 
