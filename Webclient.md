@@ -5,3 +5,12 @@ You can generate test data for all Vitadock Online Modules like Cardiodock, Gluc
 All options are shown below:
 
 ![webclient menu](images/webclient/webclientmenu.png)
+
+
+Run Tests:
+Here you can launch different read and write tasks over the API.
+
+- Role: Depending on your role, you are supplied with more or less detailed information of the test run.
+-Server: Choose the server you want to run the test agains.
+-Output options: Only as with the role 'Developer' you can adjust the output options. Here you can control which information you want to see in the test log.
+Tests: Select which modules should be tested.
