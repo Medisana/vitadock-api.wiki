@@ -7,6 +7,10 @@ All options are shown below:
 
 ![webclient menu](images/webclient/webclientmenu.png)
 
-Go to:
+Find more information and detailed description of the options here:
 
 [Run Tests](Webclient-Run-Tests)
+
+The process of authentication that the webclient uses, can be found here:
+
+[Authentication flow](Webclient-Authentication-flow)
