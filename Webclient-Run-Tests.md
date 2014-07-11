@@ -10,4 +10,4 @@ Here you can launch different read and write tasks over the API on your account 
 
 - Tests: Select which modules should be tested.
 
-![authentication][images/webclient/authentication.png]
+[[images/webclient/authentication.png]]
