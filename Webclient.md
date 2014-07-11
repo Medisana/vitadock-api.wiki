@@ -7,4 +7,6 @@ All options are shown below:
 
 ![webclient menu](images/webclient/webclientmenu.png)
 
-[Run Tests](wiki/Webclient-Run-Tests).
+Go to:
+
+[Run Tests](wiki/Webclient-Run-Tests)
