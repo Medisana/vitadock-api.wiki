@@ -16,3 +16,6 @@ The process flow is:
 2. You need to login into your account and give the webclient the permission to modify data on your account.
 3. After beeing redirected again to the webclient GUI you click on the "next" button to launch a test.
 
+The Authentication Flow can be found here:
+
+[Authentication flow](Webclient-Authentication-flow)
