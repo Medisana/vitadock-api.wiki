@@ -11,4 +11,3 @@ Here you can launch different read and write tasks over the API on your account 
 - Tests: Select which modules should be tested.
 
 ![authentication](images/webclient/authentication.png)
-![test](https://raw.githubusercontent.com/wiki/Medisana/vitadock-api/images/webclient/authentication.png)
