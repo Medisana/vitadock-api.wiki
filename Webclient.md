@@ -11,6 +11,6 @@ Find more information and detailed description of the options here:
 
 [Run Tests](Webclient-Run-Tests)
 
-The process of authentication that the webclient uses, can be found here:
+The process of authorization that the webclient uses, can be found here:
 
-[Authentication flow](Webclient-Authentication-flow)
+[Authorization flow](Webclient-Authorization-flow)
