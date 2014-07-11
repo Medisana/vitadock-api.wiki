@@ -9,4 +9,4 @@ All options are shown below:
 
 Go to:
 
-[Run Tests](wiki/Webclient-Run-Tests)
+[Run Tests](Webclient-Run-Tests)
