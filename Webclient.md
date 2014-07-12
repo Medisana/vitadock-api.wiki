@@ -10,6 +10,7 @@ All options are shown below:
 Find more information and detailed description of the options here:
 
 [Run Tests](Webclient-Run-Tests)
+[Generate data](Webclient-Generate-Data)
 
 The process of authorization that the webclient uses, can be found here:
 
