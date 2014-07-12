@@ -15,3 +15,6 @@ The process flow is:<br />
 4. Press submit and log into your account on the server. Allow the application to modify the data of your account.<br />
 5. When comming back to the webclient interface, click the "add data" button. Depending on how many days you entered it might take some time to finish this process. <br />
 6. View the log. Do not click the "add data" button again, unless you want to add another set of data.
+
+The Authorization Flow of the webclient can be found here: <br />
+[Authorization flow](Webclient-Authorization-flow)
