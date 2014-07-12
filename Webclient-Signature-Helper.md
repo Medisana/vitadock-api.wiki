@@ -1,0 +1,1 @@
+The OAuth Signature Helper is a tool to help you calculating the right signature for the OAuth-based communication. General information about which parameters the authorization header has to contain can be found in this article: [Authorization header](AUTHORIZATION-Header)
