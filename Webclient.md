@@ -13,6 +13,8 @@ Find more information and detailed description of the options here:
 
 [Generate data](Webclient-Generate-Data)
 
+[OAuth Signature Helper](Webclient-Signature-Helper)
+
 The process of authorization that the webclient uses, can be found here:
 
 [Authorization flow](Webclient-Authorization-flow)
