@@ -37,10 +37,9 @@ Comment</b>
   Pulse in bpm as an array in a string with "," as the delimiter, one entry for each second (e.g. "100,101,105,110,120,125")
   </td>
   <td> 
-Integer
+String
   </td>
   <td>
-  Range: 40-200bpm
   </td>
  </tr>
 </table>
