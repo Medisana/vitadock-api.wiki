@@ -40,6 +40,7 @@ Comment</b>
 String
   </td>
   <td>
+The maximum length of the string is 3600x12 entries (i.e. 12 days worth of data). It is recommended to sync regularly, e.g., every hour.
   </td>
  </tr>
 </table>
