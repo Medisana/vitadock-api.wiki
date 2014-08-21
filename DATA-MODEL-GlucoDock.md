@@ -1,3 +1,5 @@
+Access via /data/glucodockglucoses
+
 ## GlucoDockGlucose
 
 ### Main values
