@@ -31,7 +31,7 @@ Comment</b>
   Pulse Array
   </td>
   <td>
-  pulse_array
+  pulseArray
   </td>
   <td>
   Pulse in bpm as an array in a string with "," as the delimiter, one entry for each second (e.g. "100,101,105,110,120,125")
