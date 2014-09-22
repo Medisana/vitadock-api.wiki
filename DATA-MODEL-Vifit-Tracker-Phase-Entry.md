@@ -70,7 +70,7 @@ Steps
 steps
   </td>
   <td>
-Total number of steps of this phase
+Total number of steps of this phase (including running steps)
   </td>
   <td>
  
