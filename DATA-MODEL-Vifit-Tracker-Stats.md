@@ -1,6 +1,6 @@
 (access with tracker/stats)
 
-TrackerStats are generated / refreshed whenever new TrackerActivity / TrackerSleep data is uploaded to the server. The measurementDate is / must be set to 0:00am UTC of the day that corresponds to the measurements.
+TrackerStats are generated / refreshed whenever new (TrackerActivity)[DATA-MODEL-Vifit-Tracker-Activity] / (TrackerSleep)[DATA-MODEL-Vifit-Tracker-Sleep] data is uploaded to the server. The measurementDate is / must be set to 0:00am UTC of the day that corresponds to the measurements.
 
 ### Main Values
 
