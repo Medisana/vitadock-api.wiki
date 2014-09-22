@@ -52,7 +52,7 @@ Steps</u>
 steps
   </td>
   <td>
-Number of steps
+Number of steps (including running steps)
   </td>
   <td>
  
@@ -105,7 +105,7 @@ Float
   start_time
   </td>
   <td>
-Start time of sleep (in minutes, starting at 0:00am of that day)
+Start time of sleep (in minutes, starting at 0:00am UTC of that day)
   </td>
   <td>
 Integer
