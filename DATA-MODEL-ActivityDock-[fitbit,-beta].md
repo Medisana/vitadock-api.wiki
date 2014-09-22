@@ -13,14 +13,14 @@
 		<td>activities</td>
 		<td></td>
 		<td>Array</td>
-		<td>See [activity](wiki/DATA-MODEL-Activity-[fitbit,-beta])</td>
+		<td>See (Fitbit Activity)[wiki/DATA-MODEL-Activity-[fitbit,-beta]]</td>
 	</tr>
 	<tr>
 		<td>Distances</td>
 		<td>distances</td>
 		<td></td>
 		<td>Array</td>
-		<td>See [distance](wiki/DATA-MODEL-Distance-[fitbit,-beta])</td>
+		<td>See (Fitbit Distance)[wiki/DATA-MODEL-Distance-[fitbit,-beta]]</td>
 	</tr>
 	<tr>
 		<td><u> Active Score</u></td>
