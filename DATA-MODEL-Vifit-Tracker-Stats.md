@@ -1,5 +1,7 @@
 (access with tracker/stats)
 
+TrackerStats are generated / refreshed whenever new TrackerActivity / TrackerSleep data is uploaded to the server.
+
 ### Main Values
 
 <table>
@@ -40,7 +42,6 @@ Calories
  Float
   </td>
   <td>
-  Range: TODO
   </td>
  </tr>
  <tr>
@@ -52,14 +53,13 @@ Steps</u>
 steps
   </td>
   <td>
-Number of steps
+Number of steps (including running steps)
   </td>
   <td>
  
 Integer
   </td>
   <td>
-  Range: TODO
   </td>
  </tr>
 
@@ -77,7 +77,6 @@ Number of steps done running
  Integer
   </td>
   <td>
-  Range: TODO
   </td>
  </tr>
  <tr>
@@ -94,7 +93,6 @@ Distance walked/run
 Float
   </td>
   <td>
-  Range: TODO
   </td>
  </tr>
  <tr>
@@ -111,7 +109,7 @@ Float
  Integer
   </td>
   <td>
-  Range: 15-1440 minutes
+  Range: 1-1440 minutes
   </td>
  </tr>
 
@@ -129,7 +127,7 @@ Float
  Integer
   </td>
   <td>
-  Range: 2-1440 minutes
+  Range: 1-1440 minutes
   </td>
  </tr>
 
@@ -148,7 +146,7 @@ Float
  Integer
   </td>
   <td>
-  Range: TODO
+  Range: 1-1440 minutes
   </td>
  </tr>
 
@@ -168,7 +166,7 @@ Float
  Integer
   </td>
   <td>
-  Range: TODO
+  Range: 1-1440 minutes
   </td>
  </tr>
 
@@ -186,7 +184,7 @@ Float
  Integer
   </td>
   <td>
-  Range: TODO
+  Range: 1-1440 minutes
   </td>
  </tr>
 
@@ -204,7 +202,7 @@ Float
  Integer
   </td>
   <td>
-  Range: TODO
+  Range: 1-1440 minutes
   </td>
  </tr>
 
