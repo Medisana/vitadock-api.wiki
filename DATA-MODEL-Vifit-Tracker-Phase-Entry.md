@@ -2,6 +2,8 @@
 
 ### Main Values
 
+TrackerPhasesEntry is an optimized version of [TrackerActivityEntry](DATA-MODEL-Vifit-Activity-Entry) and [TrackerSleepQuality](DATA-MODEL-Vifit-Sleep-Quality) where similar measurements are grouped together.
+
 <table>
  <tr>
   <td>
@@ -58,7 +60,6 @@ Total number of calories of this phase
  Float
   </td>
   <td>
-  Range: TODO
   </td>
  </tr>
 
@@ -77,7 +78,6 @@ Total number of steps of this phase (including running steps)
 Integer
   </td>
   <td>
-  Range: TODO
   </td>
  </tr>
 
@@ -95,7 +95,6 @@ Total number of steps done running of this phase
  Integer
   </td>
   <td>
-  Range: TODO
   </td>
  </tr>
  <tr>
@@ -112,7 +111,6 @@ Total distance walked/ran during of this phase
 Float
   </td>
   <td>
-  Range: TODO
   </td>
  </tr>
 
