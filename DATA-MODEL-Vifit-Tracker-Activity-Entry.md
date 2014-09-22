@@ -40,7 +40,6 @@ Calories
  Float
   </td>
   <td>
-  Range: TODO
   </td>
  </tr>
  <tr>
@@ -59,7 +58,6 @@ Number of steps (including running steps)
 Integer
   </td>
   <td>
-  Range: TODO
   </td>
  </tr>
 
@@ -77,7 +75,6 @@ Number of steps done running
  Integer
   </td>
   <td>
-  Range: TODO
   </td>
  </tr>
  <tr>
@@ -94,7 +91,6 @@ Distance walked/run
 Float
   </td>
   <td>
-  Range: TODO
   </td>
  </tr>
   <tr>
