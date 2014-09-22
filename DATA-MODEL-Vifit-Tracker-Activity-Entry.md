@@ -1,4 +1,4 @@
-(sub model of Tracker Activity, contains no additional fields like measurementDate etc.)
+(sub model of [Tracker Activity](DATA-MODEL-Vifit-Tracker-Activity), contains no additional fields like measurementDate etc.)
 
 ### Main Values
 
