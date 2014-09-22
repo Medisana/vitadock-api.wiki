@@ -1,6 +1,6 @@
 ### Main values
 
-Fitbit Parent object that contains an array of (Fitbit Activities)[wiki/DATA-MODEL-Activity-[fitbit,-beta]] and (Fitbit Distances)[wiki/DATA-MODEL-Distance-[fitbit,-beta]].
+Fitbit Parent object that contains an array of [Fitbit Activities](wiki/DATA-MODEL-Activity-[fitbit,-beta]] and [Fitbit Distances](wiki/DATA-MODEL-Distance-[fitbit,-beta]).
 
 <table>
 	<tr>
