@@ -1,4 +1,4 @@
-(sub model of ActivityDock)
+(sub model of [Tracker ActivityDock](DATA-MODEL-ActivityDock-[fitbit,-beta]), contains no additional fields like measurementDate etc.)
 
 ### Main values
 
