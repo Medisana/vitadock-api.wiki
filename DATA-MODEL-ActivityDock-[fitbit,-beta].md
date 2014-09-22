@@ -1,5 +1,7 @@
 ### Main values
 
+Fitbit Parent object that contains an array of (Fitbit Activities)[wiki/DATA-MODEL-Activity-[fitbit,-beta]] and (Fitbit Distances)[wiki/DATA-MODEL-Distance-[fitbit,-beta]].
+
 <table>
 	<tr>
 		<td><b> Friendly Name</b></td>
@@ -12,15 +14,15 @@
 		<td>Activities</td>
 		<td>activities</td>
 		<td></td>
-		<td>Array</td>
-		<td>See (Fitbit Activity)[wiki/DATA-MODEL-Activity-[fitbit,-beta]]</td>
+		<td>Array of Fitbit Activity</td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>Distances</td>
 		<td>distances</td>
 		<td></td>
-		<td>Array</td>
-		<td>See (Fitbit Distance)[wiki/DATA-MODEL-Distance-[fitbit,-beta]]</td>
+		<td>Array of Fitbit Distance</td>
+		<td></td>
 	</tr>
 	<tr>
 		<td><u> Active Score</u></td>
