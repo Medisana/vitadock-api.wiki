@@ -1,4 +1,4 @@
-(sub model of Tracker Phase, contains no additional fields like measurementDate etc.)
+(sub model of [Tracker Phase](DATA-MODEL-Vifit-Tracker-Phase), contains no additional fields like measurementDate etc.)
 
 ### Main Values
 
