@@ -11,8 +11,8 @@ Only contains array of [Tracker Activity Entry](wiki/DATA-MODEL-Vifit-Tracker-Ac
 		<td><b> Comment</b></td>
 	</tr>
 	<tr>
-		<td>Tracker Phase Entries</td>
-		<td>trackerPhaseEntries</td>
+		<td>Tracker Activity Entries</td>
+		<td>trackerActivityEntries</td>
 		<td></td>
 		<td>Array of TrackerActivityEntry</td>
 		<td></td>
