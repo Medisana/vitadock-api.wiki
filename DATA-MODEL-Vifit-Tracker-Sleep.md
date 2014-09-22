@@ -2,7 +2,7 @@
 
 ### Main values
 
-Only contains array of [Tracker Sleep Qualities](/wiki/DATA-MODEL-Vifit-Tracker-Sleep-Quality). The measurementDate must be set to 0:00am UTC of the day of the phase.
+Only contains array of [Tracker Sleep Qualities](/DATA-MODEL-Vifit-Tracker-Sleep-Quality). The measurementDate must be set to 0:00am UTC of the day of the phase.
 
 <table>
 	<tr>
