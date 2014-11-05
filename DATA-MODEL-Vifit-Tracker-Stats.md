@@ -1,6 +1,7 @@
 (access with tracker/stats)
 
 TrackerStats are generated / refreshed whenever new [Tracker Activity](DATA-MODEL-Vifit-Tracker-Activity) / [Tracker Sleep](DATA-MODEL-Vifit-Tracker-Sleep) data is uploaded to the server. The measurementDate is / must be set to 0:00am UTC of the day that corresponds to the measurements.
+Running_steps are added on top of steps, i.e. if someone walks 8000 steps and runs 2000 steps, "steps" would show 8000 and "running_steps" would show 2000 (instead of steps showing 10000 and running_steps showing 2000).
 
 ### Main Values
 
