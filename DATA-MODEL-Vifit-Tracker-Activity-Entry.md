@@ -1,5 +1,7 @@
 (sub model of [Tracker Activity](DATA-MODEL-Vifit-Tracker-Activity), contains no additional fields like measurementDate etc.)
 
+Running_steps are added on top of steps, i.e. if someone walks 8000 steps and runs 2000 steps, "steps" would show 8000 and "running_steps" would show 2000 (instead of steps showing 10000 and running_steps showing 2000).
+
 ### Main Values
 
 <table>
