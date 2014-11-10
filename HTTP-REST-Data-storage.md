@@ -1,3 +1,5 @@
+> Please note that sending data from devices with an own data storage and clock/calendar (but without a timezone!) might require special handling due to timezone (or summer/winter time) changes. To simplify the process, simply add "check_24h_date=1" as a normal header variable. This is currently a simple switch and is not included into the signature calculation.
+
 <table>
 <tr><td><b>Action</b></td><td><b>Token</b></td><td><b>Resource</b></td><td><b>Return</b></td></tr>
 <tr><td><b>Data store</b><br /><br />
