@@ -4,7 +4,7 @@
 
 > Sleep with many movements: move 6-21 times in 2 minutes (the saved data is 3-10)
 
-> Bad sleep: move 22 times or move in 2 minutes (the saved data is 11)
+> Bad sleep: move 22 times or more in 2 minutes (the saved data is 11)
 
 
 (sub model of [Tracker Sleep](DATA-MODEL-Vifit-Tracker-Sleep), contains no additional fields like measurementDate etc.)
