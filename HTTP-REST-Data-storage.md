@@ -1,5 +1,3 @@
-> Please note that sending data from devices with an own data storage and clock/calendar (but without a timezone!) might require special handling due to timezone (or summer/winter time) changes. To simplify the process, simply add "check_24h_date=1" as a normal header variable. This is currently a simple switch and is not included into the signature calculation.
-
 <table>
 <tr><td><b>Action</b></td><td><b>Token</b></td><td><b>Resource</b></td><td><b>Return</b></td></tr>
 <tr><td><b>Data store</b><br /><br />
@@ -56,3 +54,15 @@ Please note:
 - *module name* is one of the following: "cardiodocks", "glucodockglucoses", "glucodockinsulins", "glucodockmeals", "targetscales" or "thermodocks"
 - *max*: To receive all data since a certain entry multiple accesses might be needed
 - Format of returning field names does not contain underscores (i.e. e.g. "activityStatus" instead of "activity_status", "createdDate" instead of "created_date" etc.)
+
+
+> Please note that sending data from devices with an own data storage and clock/calendar (but without a timezone!) might require special handling due to timezone (or summer/winter time) changes. To simplify the process, simply add "check_24h_date=1" as a normal header variable. This is currently a simple switch and is not included into the signature calculation.
+
+How the flag exactly works:
+- When POSTing entries via the /array interface, there is a chance that entries with identical data already exist from a previous synchronization.
+- If the flag is not set:
+  * look for an entry with identical measurement_date in the db.
+  * If an entry was found, skip persisting it into the db, and add the existing id directly to the return ids and continue. 
+- If the flag is set:
+  * look for a similar entry with measurement_date +/- (0h, 1h, 2h, 3h, ..., 24h) in the db.
+  * a similar entry is: same number of entries (activitydock), same diastole, systole, pulse (cardiodock), same glucose (glucodock), same insulin (glucodock), same meal (glucodock), same saturation, pulse (oxymeter), same weight, body fat (targetscale), same temperature (thermodock), same activity count (tracker activity), same sleep count (tracker sleep), same steps (tracker stats)
