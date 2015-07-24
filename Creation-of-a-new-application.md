@@ -2,19 +2,19 @@
 
 ### Test server
 
-* Register new account on the [test server](https://vitacloud.medisanaspace.com/signup).
+* Register new account on the [test server](https://test-cloud.vitadock.com/signup).
 * Check the developer checkbox during registration
 
 ### Production server
 
 * Register new account (or login to existing account) on the [production server](https://cloud.vitadock.com/signup).
-* [Contact us](mailto:cloud@vitadock.com?subject=Developer access) using your email address you have used for registration. 
+* [Contact us](mailto:developer@medisana.zendesk.com?subject=Developer access) using your email address you have used for registration. 
   - Please provide us with a short description and/or URL of your project. 
   - We are offering a chat with our software architect to discuss the implementation, feel free to ask if you are interested (usually this speeds up initial implementation).
 
 ## Administration
 
-* Once cleared your account will have new options in the [settings / applications](https://vitacloud.medisanaspace.com/rights) ([production server](https://cloud.vitadock.com/rights)) view
+* Once cleared your account will have new options in the [settings / applications](https://test-cloud.vitadock.com/rights) ([production server](https://cloud.vitadock.com/rights)) view
 * Here you can create a new application or manage your existing applications:
   - The _Application Name_ is mandatory.
   - _Company_, _Version Number_, _Description_, _Website URL_, _Callback URL_ and _Monitoring URL_ will be displayed to the _VitaDock Online User_ when you ask him for permission to access his data.
