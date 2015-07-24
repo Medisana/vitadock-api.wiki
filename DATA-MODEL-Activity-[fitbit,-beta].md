@@ -1,5 +1,7 @@
 (sub model of [Tracker ActivityDock](DATA-MODEL-ActivityDock-[fitbit,-beta]), contains no additional fields like measurementDate etc.)
 
+PLEASE NOTE: This is beta and refers to fitbit, not the Medisana ViFit Tracker. In the future, both modules will be combined.
+
 ### Main values
 
 <table>
