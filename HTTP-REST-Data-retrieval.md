@@ -35,7 +35,7 @@ Access Token</i><br /><br />
 
 Please note:
 
-- module name is one of the following: "cardiodocks", "glucodockglucoses", "glucodockinsulins", "glucodockmeals", "targetscales" or "thermodocks"
+- module name is one of the following: "cardiodocks", "glucodockglucoses", "glucodockinsulins", "glucodockmeals", "targetscales", "thermodocks", "tracker/stats", "tracker/activity", "tracker/sleep"
 - *max*: To receive all data since a certain entry multiple accesses might be needed
 - date for *Data retrieval* refers to the measurement date (i.e. client time)
 - Date for *Data count* and *Data synchronization* refers to creation date (i.e. server time)
