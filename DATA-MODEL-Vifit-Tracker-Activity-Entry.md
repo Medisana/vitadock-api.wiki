@@ -42,7 +42,7 @@ Calories
  Float
   </td>
   <td>
-(including calculated basal metabolic rate)
+(excluding calculated basal metabolic rate)
   </td>
  </tr>
  <tr>
