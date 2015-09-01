@@ -40,7 +40,7 @@ Many requests demand the existence of an _Authorization Header_ in the HTTP Head
 - Text names and values must be encoded as UTF-8 octets before percent-encoding them per [RFC3629](http://tools.ietf.org/html/rfc3629)
 - All characters except ([A-Z,a-z,0-9,’-‘,’.’,’_’,’~’]) must be encoded
 
-**Please note** that there are existing libraries that do the encoding (e.g. `java.net.URLEncoder`) but that their implementations might differ. For example some libraries do not encode apostrophe (‘) into %27. E.g. “I’m sick” needs to be encoded into “I%27m+sick”.
+**Please note** that there are existing libraries that do the encoding (e.g. `java.net.URLEncoder`) but that their implementations might differ. For example some libraries do not encode apostrophe (‘) into %27. E.g. “I’m sick” needs to be encoded into “I%27m+sick”. Please note that for oauth_version 1.0, we use '+' as encoding for space. This is fixed in other versions (%20).
 
 ## Base Parameter String**
 
