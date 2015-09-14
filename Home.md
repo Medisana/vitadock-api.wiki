@@ -1,8 +1,11 @@
 ***
 Servers:
 
+### Production server (updated 1-2 times a month)
 - https://cloud.vitadock.com
-- https://cloud.vitadock.com/webclient (generate sample data - available soon)
+- https://cloud.vitadock.com/webclient (generate sample data for production server)
+
+### Test server (separate accounts, not connected to the production server, updated regularly)
 - https://test-cloud.vitadock.com (for testing)
 - https://test-cloud.vitadock.com/webclient (generate sample data for test server)
 
