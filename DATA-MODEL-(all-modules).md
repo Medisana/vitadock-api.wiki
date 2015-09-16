@@ -69,13 +69,13 @@ GUID
  <tr>
   <td><u>
 Timestamp of
-  measurement</u>
+  measurement (miliseconds)</u>
   </td>
   <td>
 measurement_date
   </td>
   <td>
-  Timestamp (UTC) at which measurement
+  Timestamp (UTC, milliseconds) at which measurement
   was performed. Set by iOS device
   </td>
   <td>
@@ -87,21 +87,20 @@ DateTime
  </tr>
  <tr>
   <td>
-  Timestamp of last update
+  Timestamp (milliseconds) of last update
   </td>
   <td>
   updated_date
   </td>
   <td>
-  Timestamp (UTC) at which result was
+  Timestamp (UTC, milliseconds) at which result was
   transmitted to the server.
   </td>
-  <td>
- 
+  <td> 
 DateTime
   </td>
   <td>
-  This timestamp will be used to sync
+  This timestamp (milliseconds) will be used to sync
   latest measurements and is set by the server.
   </td>
  </tr>
