@@ -57,6 +57,7 @@ birthday
   Date
   </td>
   <td>
+z.B. 2013-05-17
   </td>
  </tr>
  <tr>
