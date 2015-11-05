@@ -174,7 +174,7 @@ Integer
 Goal sleep
   </td>
   <td>
-goal_sleep
+goalSleep
   </td>
   <td>
 Goal number of minutes for sleep
