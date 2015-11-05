@@ -103,7 +103,7 @@ Float
 Length unit
   </td>
   <td>
-length_unit
+lengthUnit
   </td>
   <td>
 Unit of a length
@@ -120,7 +120,7 @@ String
 Goal steps
   </td>
   <td>
-goal_steps
+goalSteps
   </td>
   <td>
 Number of steps of the daily goal
@@ -138,7 +138,7 @@ Range: 0-99999 (default: 8000)
 Body Weight
   </td>
   <td>
-body_weight
+bodyWeight
   </td>
   <td>
 Weight of the user in kg
@@ -156,7 +156,7 @@ Range: 30.0-999.9 (must not be NULL, default 70.0)
 Goal calories
   </td>
   <td>
-goal_calories
+goalCalories
   </td>
   <td>
 Goal calories / day
