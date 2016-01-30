@@ -1,4 +1,4 @@
-(access via glucodocks/settings)
+(access via /data/glucodocks/settings)
 
 ## GlucoDockGlucose Settings
 
