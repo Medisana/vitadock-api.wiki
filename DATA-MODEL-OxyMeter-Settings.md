@@ -1,4 +1,4 @@
-(access via oxymeters/settings)
+(access via /data/oxymeters/settings)
 
 ### Main values
 
