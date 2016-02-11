@@ -1,3 +1,5 @@
+Access via /data/oxymeters
+
 ### Main values
 
 <table>
