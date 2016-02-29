@@ -139,4 +139,5 @@ Please note:
 - For module fields please see wiki pages about the DATA MODEL 
 - module name is one of the following: "cardiodocks", "glucodockglucoses", "glucodockinsulins", "glucodockmeals", "targetscales" or "thermodocks"
 - Your application should check incoming requests on your callback and subscription URL for proper Authorization Headers. This way you can ensure that the data comes from an authorized source and no third party abuses your service.
-- *module_id* refers to one of the following: 0:Cardiodock,  1:Glucodock (glucose), 2: Glucodock (insulin), 3: Glucodock (meal), 4: Targetscale, 5: Thermodock
+- *module_id* refers to one of the following: 0:Cardiodock,  1:Glucodock (glucose), 2: Glucodock (insulin), 3: Glucodock (meal), 4: Targetscale, 5: Thermodock, ...
+- If the user deletes the access token, the server sends a notification of module_id=-1
