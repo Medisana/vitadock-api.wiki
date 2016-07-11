@@ -52,7 +52,7 @@ https://groups.google.com/d/forum/vitadock-online-api
 
 There, we will announce current open issues, planned downtimes and planned API changes. Feel free to use these new groups to post your general or API questions.
 
-In case you have any questions, feel free to contact us at [developer@medisana.zendesk.com](mailto:developer@medisana.zendesk.com)!
+In case you have any questions, feel free to contact us at [developer@medisanaspace.com](mailto:developer@medisanaspace.com)!
 
 Best regards,
 
