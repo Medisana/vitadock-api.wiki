@@ -186,4 +186,113 @@ Integer
 Range: 0-1440 (default: 480)
   </td>
  </tr>
+
+ <tr>
+  <td>
+Calorie unit
+  </td>
+  <td>
+calorieUnit
+  </td>
+  <td>
+Unit of a calories
+  </td>
+  <td>  
+String
+  </td>
+  <td>
+  max length 8 characters
+  </td>
+ </tr>
+
+ <tr>
+  <td>
+Distance unit
+  </td>
+  <td>
+distanceUnit
+  </td>
+  <td>
+Unit for distance
+  </td>
+  <td>  
+String
+  </td>
+  <td>
+  max length 8 characters
+  </td>
+ </tr>
+
+ <tr>
+  <td>
+Sleep duration target
+  </td>
+  <td>
+sleepDurationTarget
+  </td>
+  <td>
+Target for sleep duration
+  </td>
+  <td>  
+Integer
+  </td>
+  <td>
+Duration in minutes
+  </td>
+ </tr>
+
+ <tr>
+  <td>
+Step Target
+  </td>
+  <td>
+stepTarget
+  </td>
+  <td>
+Target for steps
+  </td>
+  <td>  
+Integer
+  </td>
+  <td>
+Step target, please check weather to use this or goalSteps.
+  </td>
+ </tr>
+
+ <tr>
+  <td>
+Temperature Unit
+  </td>
+  <td>
+temperatureUnit
+  </td>
+  <td>
+Unit for temperature
+  </td>
+  <td>  
+String
+  </td>
+  <td>
+Max length 8 chars.
+  </td>
+ </tr>
+
+ <tr>
+  <td>
+Calorie target
+  </td>
+  <td>
+calorieTarget
+  </td>
+  <td>
+Calorie target value
+  </td>
+  <td>  
+Float
+  </td>
+  <td>
+ 
+  </td>
+ </tr>
+
 </table>
