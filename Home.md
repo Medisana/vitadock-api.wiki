@@ -56,5 +56,5 @@ In case you have any questions, feel free to contact us at [developer@medisanasp
 
 Best regards,
 
-Clemens Lode
-Software Architect VitaDock® Online
+Jan Krause
+Senior Software Developer VitaDock® Online
