@@ -25,23 +25,17 @@ Type</b>
 Comment</b>
   </td>
  </tr>
-{"coord":{"lon":139,"lat":35},
-"sys":{"country":"JP","sunrise":1369769524,"sunset":1369821049},
-"weather":[{"id":804,"main":"clouds","description":"overcast clouds","icon":"04n"}],
-"main":{"temp":289.5,"humidity":89,"pressure":1013,"temp_min":287.04,"temp_max":292.04},
-"wind":{"speed":7.31,"deg":187.002},
-"rain":{"3h":0},
-"clouds":{"all":92},
-"dt":1369824698,
-"id":1851632,
-"name":"Shuzenji",
-"cod":200}
-
  <tr><td><u>Sunrise</u></td><td>sunrise</td><td>Sunrise time</td><td>timestamp (UTC)</td><td>1369769524</td></tr>
  <tr><td><u>Sundown</u></td><td>sundown</td><td>Sundown time</td><td>timestamp (UTC)</td><td>1369821049</td></tr>
  <tr><td><u>ID</u></td><td>id</td><td>Weather ID, see https://openweathermap.org/weather-conditions</td><td>Integer<td><td>e.g., 804 for overcast clouds</td></tr>
  <tr><td><u>Temperature</u></td><td>temperature</td><td>Temperature in Kelvin</td><td>Integer</td><td>Range: 0+</td></tr>
- <tr><td><u>Systole</u></td><td>systole</td><td>Systolic blood pressure in mmHg</td><td>Integer</td><td>Range: 0-300mmHg</td></tr>
- <tr><td><u>Systole</u></td><td>systole</td><td>Systolic blood pressure in mmHg</td><td>Integer</td><td>Range: 0-300mmHg</td></tr>
- <tr><td><u>Systole</u></td><td>systole</td><td>Systolic blood pressure in mmHg</td><td>Integer</td><td>Range: 0-300mmHg</td></tr>
+ <tr><td><u>Humidity</u></td><td>humidity</td><td>Humidity in percent</td><td>Integer</td><td>Range: 0-100</td></tr>
+ <tr><td><u>Pressure</u></td><td>pressure</td><td>Pressure in hPa</td><td>Integer</td><td></td></tr>
+ <tr><td><u>Wind Speed</u></td><td>wind_speed</td><td>Wind speed in meter per second</td><td>Integer</td><td>Range:
+ 0+</td></tr>
+ <tr><td><u>Wind Direction</u></td><td>wind_direction</td><td>Wind direction in degrees</td><td>Double</td><td>Range: 0.000 -
+ 359.999</td></tr>
+ <tr><td><u>Rain</u></td><td>rain</td><td>Rain volume for the last 3 hours in mm</td><td>Integer</td><td>Range: 0+</td></tr>
+<tr><td><u>Snow</u></td><td>snow</td><td>Snow volume for the last 3 hours in mm</td><td>Integer</td><td>Range: 0+</td></tr>
+<tr><td><u>Cloudiness</u></td><td>cloudiness</td><td>Cloud coverage in percent</td><td>Integer</td><td>Range: 0-100</td></tr>
 </table>
