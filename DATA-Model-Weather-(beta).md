@@ -27,7 +27,7 @@ Comment</b>
  </tr>
  <tr><td><u>Sunrise</u></td><td>sunrise</td><td>Sunrise time</td><td>timestamp (UTC)</td><td>1369769524</td></tr>
  <tr><td><u>Sundown</u></td><td>sundown</td><td>Sundown time</td><td>timestamp (UTC)</td><td>1369821049</td></tr>
- <tr><td><u>ID</u></td><td>id</td><td>Weather ID</td><td>Integer<td><td>e.g., 804 for overcast clouds</td></tr>
+ <tr><td><u>ID</u></td><td>id</td><td>Weather ID</td><td>Integer</td><td>e.g., 804 for overcast clouds</td></tr>
  <tr><td><u>Temperature</u></td><td>temperature</td><td>Temperature in Kelvin</td><td>Integer</td><td>Range: 0+</td></tr>
  <tr><td><u>Humidity</u></td><td>humidity</td><td>Humidity in percent</td><td>Integer</td><td>Range: 0-100</td></tr>
  <tr><td><u>Pressure</u></td><td>pressure</td><td>Pressure in hPa</td><td>Integer</td><td></td></tr>
