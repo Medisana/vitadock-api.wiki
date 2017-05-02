@@ -1,3 +1,5 @@
+https://cloud.vitadock.com/data/uvweather
+
 Call includes parameters &lon=123.01&lat=456.02 (replace 123.01 with longitude and 456.02 with latitude). Digits beyond decimal point to search radius
 No decimal part ~78km 
 1 digit 7862 m 
