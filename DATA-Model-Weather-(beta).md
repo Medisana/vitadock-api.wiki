@@ -1,3 +1,5 @@
+https://cloud.vitadock.com/data/weather
+
 Call includes parameters &lon=123&lat=456 (replace 123 with longitude and 456 with latitude). For the weather ID, see https://openweathermap.org/weather-conditions
 
 ### Main values
