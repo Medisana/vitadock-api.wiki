@@ -1,3 +1,5 @@
+## THIS INTERFACE IS DEPRICATED AND IS NOT AVAILABLE ANYMORE ##
+
 The server can return a unique public user id that remains constant and unique for each user / application combination. It will be created the first time you access this interface: https://cloud.vitadock.com/data/publicusers/sync 
 (other interfaces, e.g. for deleting or posting, are not supported)
 
