@@ -12,9 +12,9 @@ Connection to VitaDock Online is made through three entry points:
 
 The test server is the most-up-to-date server with easy debugging capabilities on our sides and easy access for developers. Use this server first for initial testing and then move on to the production server. Please note that (due to regular updates) the server might go down sometimes.
 
-* **https://test-cloud.vitadock.com/**
-* **https://test-cloud.vitadock.com/auth**
-* **https://test-cloud.vitadock.com/data**
+* **https://test-cloud.vitadock.online/**
+* **https://test-cloud.vitadock.online/auth**
+* **https://test-cloud.vitadock.online/data**
 
 _Please note that the data on these servers are potentially unsafe due to frequent untested updates. Do **not** store real data on the test servers._
 
