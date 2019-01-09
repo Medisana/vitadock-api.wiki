@@ -6,7 +6,7 @@ Servers:
 - https://cloud.vitadock.com/webclient (generate sample data for production server)
 
 ### Test server (separate accounts, not connected to the production server, updated regularly)
-- https://test-cloud.vitadock.com (for testing)
+- https://test-cloud.vitadock.online (for testing)
 - https://test-cloud.vitadock.com/webclient (generate sample data for test server)
 
 ***
@@ -23,7 +23,7 @@ _Figure 1_ - Example for implementation within a website project
 
 - We have also prepared some [sample code](https://github.com/Medisana/vitadock-api) (currently JAVA, we will add PHP, ObjectiveC etc. later) for you to look at.
 
-- Check out our [webclient](https://test-cloud.vitadock.com/webclient/) to test the Open Authentication handshaking and to generate random data (currently only available for the https://test-cloud.vitadock.com test server).
+- Check out our [webclient](https://test-cloud.vitadock.online/webclient/) to test the Open Authentication handshaking and to generate random data (currently only available for the https://test-cloud.vitadock.online test server).
 
 - Check out this [sample output](wiki/SAMPLE-OUTPUT-java-client-standalone) of the standalone JAVA client and compare it with the output of your own application.
 
