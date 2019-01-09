@@ -7,7 +7,7 @@ Servers:
 
 ### Test server (separate accounts, not connected to the production server, updated regularly)
 - https://test-cloud.vitadock.online (for testing)
-- https://test-cloud.vitadock.com/webclient (generate sample data for test server)
+- https://test-cloud.vitadock.online/webclient (generate sample data for test server)
 
 ***
 
