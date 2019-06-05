@@ -144,7 +144,7 @@ bodyWeight
 Weight of the user in kg
   </td>
   <td>  
-Integer
+Float
   </td>
   <td>
 Range: 30.0-999.9 (must not be NULL, default 70.0)
