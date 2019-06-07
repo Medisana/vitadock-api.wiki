@@ -2,7 +2,7 @@
 
 ### Test server
 
-* Register new account on the [test server](https://test-cloud.vitadock.com/signup).
+* Register new account on the [test server](https://test-cloud.vitadock.online/signup).
 * Check the developer checkbox during registration
 
 ### Production server
@@ -14,7 +14,7 @@
 
 ## Administration
 
-* Once cleared your account will have new options in the [settings / applications](https://test-cloud.vitadock.com/rights) ([production server](https://cloud.vitadock.com/rights)) view
+* Once cleared your account will have new options in the [settings / applications](https://test-cloud.vitadock.online/rights) ([production server](https://cloud.vitadock.com/rights)) view
 * Here you can create a new application or manage your existing applications:
   - The _Application Name_ is mandatory.
   - _Company_, _Version Number_, _Description_, _Website URL_, _Callback URL_ and _Monitoring URL_ will be displayed to the _VitaDock Online User_ when you ask him for permission to access his data.
