@@ -54,7 +54,3 @@ There, we will announce current open issues, planned downtimes and planned API c
 
 In case you have any questions, feel free to contact us at [developer@medisanaspace.com](mailto:developer@medisanaspace.com)!
 
-Best regards,
-
-Jan Krause
-Senior Software Developer VitaDock® Online
