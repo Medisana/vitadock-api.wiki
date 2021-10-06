@@ -3,7 +3,7 @@
 ### Test server
 
 * Register new account on the [test server](https://test-cloud.vitadock.online/signup).
-* Check the developer checkbox during registration
+* [Contact us](mailto:developer@medisana.zendesk.com?subject=Developer access) using your email address you have used for registration, to give your account the developer access.
 
 ### Production server
 
